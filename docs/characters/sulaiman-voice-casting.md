@@ -157,12 +157,14 @@ Use these exact voice IDs as Sulaiman's production voice reference. Keep the app
 | Item | Status |
 |---|---|
 | Voice identity direction | Approved |
-| Natural child voice | Approved |
+| Natural child voice direction, age impression 4–5 | Approved as performance direction |
 | Balanced cheerful energy | Approved |
-| Casting route | AI-generated voice selected |\n| TTS platform | Google Cloud TTS Chirp 3 HD selected |\n| Candidate voice selection | **Approved — Achird** |
+| Casting route | AI-generated voice |
+| TTS platform | Google Cloud TTS Chirp 3 HD |
 | Indonesian production voice | **Approved — `id-ID-Chirp3-HD-Achird`** |
 | English production voice | **Approved — `en-US-Chirp3-HD-Achird`** |
-| Further audition | Not required |
-| Final voice approval | **Approved by project owner** |
+| Alnilam and Puck | Not selected |
+| Further audition | Not required by project owner |
+| Final voice selection | **Approved by project owner** |
 
-**Casting principle:** Choose the voice that feels like the same warm, curious little boy in both languages and can be reproduced consistently and lawfully throughout the series.
+**Casting principle:** Achird is Sulaiman's approved voice identity for both language tracks. Preserve the warm, curious, friendly, and balanced performance direction across episodes. Any future change requires a new project-owner decision.
