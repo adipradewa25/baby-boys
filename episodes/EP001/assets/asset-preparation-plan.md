@@ -1,13 +1,13 @@
 # EP001 — Asset Preparation Plan
 
 **Episode ID:** EP001  
-**Version:** 1.0  
+**Version:** 1.1  
 **Status:** IN PROGRESS — Stage 05  
 **Storyboard:** Approved by project owner  
 **Environment concept:** Approved by project owner  
 **Toy airplane visual direction and four-view reference pack:** Approved by project owner  
-**Distant airplane visual concept:** Approved by project owner  
-**Shot 02 composite V1:** Approved by project owner  
+**Distant airplane visual concept and Shot 02 composite V1:** Approved by project owner  
+**Audio creative direction:** Assistant recommendation selected for owner workflow; actual audio audition/download/license evidence pending  
 **Languages:** Shared visual assets for Indonesian and English versions
 
 ## 1. Preparation objective
@@ -34,7 +34,7 @@ Use the already approved Sulaiman references; do not redesign or regenerate his 
 | EP001-A002 | Home garden environment | Shots 01–05 | Warm, safe, simple backyard; vertical 9:16; no people or text; leave clear space for character placement | Approved concept; repository reference JPEG available |
 | EP001-A003 | Distant airplane visual | Shot 02 | Small generic passenger airplane silhouette, far away in open sky; no airline marks or readable text | Visual concept V2 and composite V1 approved by project owner; local files |
 | EP001-A004 | Toy airplane prop | Shots 04–05 | Friendly, simple preschool toy; consistent silhouette, colors and details | Approved: overall design and four isolated local view references |
-| EP001-A005 | Music and sound effects | All shots | Gentle, playful instrumental bed; distant airplane ambience; subtle toy-play whoosh | Candidates researched; audition and final owner selection pending |
+| EP001-A005 | Music and sound effects | All shots | Gentle, playful instrumental bed; distant airplane ambience; no unnecessary transition stings | Creative selections recommended: “Smile” and “Low airplane flying over”; owner audition, download and license evidence pending |
 | EP001-A006 | Subtitle layout reference | All shots | Large high-contrast captions, lower safe area, no obstruction of face or prop | To prepare during edit setup |
 
 ## 4. Repository reference images
@@ -113,7 +113,7 @@ Additional multi-view toy airplane sheets are working references only; they are 
 - Sulaiman wears his everyday outfit in every EP001 shot; no pilot dress-up uniform.
 - Inspect face, hair silhouette, proportions, clothing graphic, hands and prop interaction before accepting any render.
 
-## 7. Audio asset requirements and shortlist
+## 7. Audio asset direction and shortlist
 
 - Indonesian voice: `id-ID-Chirp3-HD-Achird`.
 - English voice: `en-US-Chirp3-HD-Achird`.
@@ -122,22 +122,26 @@ Additional multi-view toy airplane sheets are working references only; they are 
 - Avoid cockpit alerts, radio chatter, takeoff procedure sounds or anything suggesting that Sulaiman is operating an aircraft.
 - Music and effects must be original or properly licensed; record exact item title, creator, download date, source URL, license type and a copy/screenshot of the license at download time.
 
-**Shortlisted Mixkit candidates (researched, not auditioned/downloaded/selected):**
+**Selected creative recommendations:**
 
-| Need | Candidate | Source |
+| Role | Selected candidate | Use |
 |---|---|---|
-| Background music — first candidate | “Smile” — Michael Ramir C. (1:37); Children / Folk Pop / Happy / Fun / Acoustic Guitar / Soft | https://mixkit.co/free-stock-music/folk-pop/ |
-| Background music — alternative | “Feeling Happy” — Ahjay Stelino (2:28); Children / Pop / Happy / Carefree / Acoustic Guitar / Bass | https://mixkit.co/free-stock-music/children/ |
-| Distant airplane ambience | “Low airplane flying over” (0:10) | https://mixkit.co/free-sound-effects/airport/ |
-| Alternative airplane ambience | “Transport airplane flying rumble” (1:03) | https://mixkit.co/free-sound-effects/airport/ |
-| Toy-play transition | “Fast small sweep transition” (0:01) | https://mixkit.co/free-sound-effects/transition/ |
+| Main music bed | “Smile” — Michael Ramir C. (1:37) | Gentle cheerful bed across the story; duck under dialogue, lift slightly in the closing moment |
+| Airplane ambience | “Low airplane flying over” (0:10) | Very low-level distant flyover texture in Shots 01–02 only; fade naturally |
+| Toy-play transition SFX | None selected | Avoid an unnecessary cinematic whoosh; the toy movement can be supported by the music and natural foley if needed |
+
+Mixkit catalogue metadata describes “Smile” as Children / Folk Pop / Happy / Fun / Acoustic Guitar / Bass / Soft, and “Low airplane flying over” as a 10-second airport sound effect. This is a creative recommendation based on catalogue description and fit to the story; the actual audio files have not been auditioned in this workflow.
+
+**Sources:**
+- Smile: https://mixkit.co/free-stock-music/folk-pop/
+- Low airplane flying over: https://mixkit.co/free-sound-effects/airport/
 
 **License notes verified against Mixkit's official pages on 2026-12-06:**
 - Mixkit Stock Music Free License permits commercial and non-commercial projects and explicitly includes social media video posts and online marketing ads. It excludes CDs/DVDs, video games, and TV/radio broadcasts. Music items must not be claimed as original or registered with a rights-management service: https://mixkit.co/license/modal/musicFree/
 - Mixkit Sound Effects Free License permits commercial and non-commercial projects and explicitly includes social media posts, online marketing ads, filmmaking and broadcast. Raw SFX may not be redistributed as standalone stock or included in a tool/template: https://mixkit.co/license/modal/sfxFree/
 - Mixkit has separate licenses by item type; confirm that each individual downloaded item is offered under the relevant Free License: https://mixkit.co/license/
 
-Do not treat this shortlist as final audio selection. The project owner must audition the candidates, choose suitable tracks, download them directly, and retain the source file plus license evidence locally. Do not redistribute raw stock assets separately.
+The project owner should download the two selected files directly from Mixkit, listen to them in the editing workflow, and retain the source files plus license evidence locally. If the actual music or SFX sounds unsuitable, replace it before final mix. Do not redistribute raw stock assets separately.
 
 ## 8. Asset acceptance checklist
 
@@ -147,8 +151,8 @@ Do not treat this shortlist as final audio selection. The project owner must aud
 - [x] Toy airplane visual design approved by project owner.
 - [x] Four isolated toy airplane view references approved by project owner.
 - [x] Approved Sulaiman reference images are committed to the repository.
-- [ ] Music candidate auditioned and selected by project owner.
-- [ ] Airplane ambience and toy-play effect auditioned and selected by project owner.
+- [x] Music and airplane ambience creative candidates selected as the recommended direction.
+- [ ] Actual music and ambience files auditioned and accepted by project owner.
 - [ ] Exact licenses and source records saved locally for every selected audio file.
 - [ ] No unapproved redesign of Sulaiman.
 - [ ] No logos, unintended text or watermarks in production assets.
@@ -161,7 +165,7 @@ Do not treat this shortlist as final audio selection. The project owner must aud
 **Stage 05 status:** In progress.  
 **Stage 06 — Animation:** Blocked until all required assets are available and approved.
 
-**Immediate dependencies:** Audition/select the background music, airplane ambience and toy-play sound effect; save license evidence locally. Animation remains blocked until the complete asset set passes review.
+**Immediate dependencies:** Download and audition the recommended music and airplane ambience; save license evidence locally. Animation remains blocked until the complete asset set passes review.
 
 ---
 
