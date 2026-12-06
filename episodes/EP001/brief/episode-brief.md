@@ -2,7 +2,7 @@
 
 **Episode ID:** EP001  
 **Status:** APPROVED — project owner  
-**Version:** 1.0  
+**Version:** 1.1  
 **Brand:** BABY BOYS  
 **Target audience:** Children aged 2–5  
 **Target duration:** 30–45 seconds  
@@ -94,14 +94,14 @@ Create separate Indonesian and English voice-over tracks after the two scripts a
 | Story premise | Approved |
 | Episode brief | **Approved by project owner** |
 | Research/fact check | Not required unless factual claims are added |
-| Indonesian script | Draft 0.1 — awaiting approval |
-| English adaptation | Draft 0.1 — awaiting approval |
-| Storyboard | Not started — blocked until scripts approved |
-| Asset preparation | Not started |
+| Indonesian script | **Approved by project owner — v1.0** |
+| English adaptation | **Approved by project owner — v1.0** |
+| Storyboard | Draft 0.1 — awaiting approval |
+| Asset preparation | Not started — blocked until storyboard approved |
 | Voice-over | Not started |
 | Animation/edit/QC | Not started |
 
-**Next step:** Review and approve both language scripts before Stage 04 — Storyboard.
+**Next step:** Review and approve the storyboard before Stage 05 — Asset Preparation.
 
 ---
 
