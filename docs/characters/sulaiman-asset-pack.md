@@ -2,7 +2,7 @@
 
 **Character ID:** CHAR-001  
 **Brand:** BABY BOYS  
-**Status:** Everyday turnaround, expression sheet, and pose sheet approved; pilot outfit turnaround awaiting final review
+**Status:** Everyday turnaround, expression sheet, pose sheet, and pilot outfit turnaround approved
 
 ## 1. Purpose
 
@@ -44,7 +44,7 @@ Use only when Sulaiman is pretending to be a pilot or imagining a dream flight. 
 | Asset | Required views/content | Status |
 |---|---|---|
 | Everyday turnaround | Front, 3/4 front, side, 3/4 back, back | Approved |
-| Pilot outfit turnaround | Front, 3/4 front, side, 3/4 back, back | Standalone concept generated; review pending |
+| Pilot outfit turnaround | Front, 3/4 front, side, 3/4 back, back | Approved by project owner |
 | Expression sheet | Happy, laughing, curious, surprised, excited, sad, worried, proud, confused, thoughtful | Approved by project owner |
 | Pose sheet | Waving, running, jumping, sitting/reading, observing, pointing, pretend flying | Approved by project owner |
 | Costume reference | Everyday outfit and pilot dress-up outfit | Combined concept generated; detail review pending |
@@ -64,7 +64,7 @@ The standalone everyday turnaround has been reviewed and approved by the project
 
 The generated sheet preserves the approved everyday outfit: white shirt with red sleeves and airplane graphic, beige shorts, blue-and-white sneakers, and yellow-blue backpack. The approved outfit is a white shirt with red sleeves and airplane graphic, beige shorts, blue-and-white sneakers, and yellow-blue backpack. Preserve the same hair silhouette, face, childlike proportions, and costume construction in future production references.
 
-## 6. Pilot outfit turnaround concept\n\nA standalone pilot-outfit turnaround concept has been generated with five views: front, three-quarter front, side, three-quarter back, and back. It uses a navy uniform, white shirt and dark tie, gold sleeve stripes and buttons, a navy cap with gold wing emblem, and dark shoes. This is a review candidate only; do not mark it as an approved production master until the project owner approves it.\n\n## 7. Pose and gesture sheet concept\n\nA standalone pose-and-gesture concept has been generated. It includes neutral standing, hands on hips, waving, pointing, thumbs-up, looking upward, reading, writing, computer learning, block play, pretend airplane play, ball play, running, jumping, observing, peeking, helping, contextual emotional body poses, resting, listening, talking, and playing with a friend. Optional hand gestures and props are included as production references. The sheet is a review candidate until approved. Keep body proportions, face, hair, and clothing consistent with the approved everyday turnaround. Pilot poses must use the pilot dress-up outfit only in pretend-play scenes.\n\n## 8. Pose and gesture approval\n\nThe project owner has approved the pose-and-gesture concept as the production direction. The reference includes neutral standing, hands on hips, waving, pointing, thumbs-up, looking upward, reading, writing, computer learning, block play, pretend airplane play, ball play, running, jumping, observing, peeking, helping, contextual emotional body poses, resting, listening, talking, and playing with a friend. Optional hand gestures and props are supporting references. Preserve the approved everyday turnaround identity and proportions. Pilot poses must use the pilot dress-up outfit only in pretend-play scenes.\n\n## 9. Continuity rules
+## 6. Approved pilot outfit turnaround\n\nA standalone pilot-outfit turnaround concept has been generated with five views: front, three-quarter front, side, three-quarter back, and back. It uses a navy uniform, white shirt and dark tie, gold sleeve stripes and buttons, a navy cap with gold wing emblem, and dark shoes. The project owner has approved this design as the official pilot dress-up reference. Preserve the navy uniform, white shirt and dark tie, gold sleeve stripes and buttons, navy cap with gold wing emblem, and dark shoes.\n\n## 7. Pose and gesture sheet concept\n\nA standalone pose-and-gesture concept has been generated. It includes neutral standing, hands on hips, waving, pointing, thumbs-up, looking upward, reading, writing, computer learning, block play, pretend airplane play, ball play, running, jumping, observing, peeking, helping, contextual emotional body poses, resting, listening, talking, and playing with a friend. Optional hand gestures and props are included as production references. The sheet is a review candidate until approved. Keep body proportions, face, hair, and clothing consistent with the approved everyday turnaround. Pilot poses must use the pilot dress-up outfit only in pretend-play scenes.\n\n## 8. Pose and gesture approval\n\nThe project owner has approved the pose-and-gesture concept as the production direction. The reference includes neutral standing, hands on hips, waving, pointing, thumbs-up, looking upward, reading, writing, computer learning, block play, pretend airplane play, ball play, running, jumping, observing, peeking, helping, contextual emotional body poses, resting, listening, talking, and playing with a friend. Optional hand gestures and props are supporting references. Preserve the approved everyday turnaround identity and proportions. Pilot poses must use the pilot dress-up outfit only in pretend-play scenes.\n\n## 9. Continuity rules
 
 1. Preserve Sulaiman's face shape, cheeks, eyes, hair silhouette, and hair color.
 2. Keep his apparent age and preschool body proportions consistent.
@@ -105,5 +105,5 @@ The generated sheet preserves the approved everyday outfit: white shirt with red
 - Pilot dress-up outfit direction: approved.
 - Combined production concept sheet: generated.
 - Standalone everyday turnaround: approved.
-- Standalone pilot turnaround concept: generated; final approval not yet explicitly recorded.\n- Standalone expression sheet: approved by project owner.\n- Standalone pose-and-gesture concept: approved by project owner.\n- Standalone expression sheet and pose sheet: pending.
+- Standalone pilot outfit turnaround: approved by project owner.\n- Standalone expression sheet: approved by project owner.\n- Standalone pose-and-gesture concept: approved by project owner.\n- Standalone expression sheet and pose sheet: pending.
 - Voice identity: natural child voice, balanced cheerful energy — approved. Voice actor/synthetic voice selection and sample approval pending.
