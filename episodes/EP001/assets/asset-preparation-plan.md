@@ -1,7 +1,7 @@
 # EP001 — Asset Preparation Plan
 
 **Episode ID:** EP001  
-**Version:** 0.2  
+**Version:** 0.3  
 **Status:** IN PROGRESS — Stage 05  
 **Storyboard:** Approved by project owner  
 **Environment concept:** Approved by project owner  
@@ -21,14 +21,14 @@ Use the already approved Sulaiman references; do not redesign or regenerate his 
 - Everyday outfit — white T-shirt with red sleeves and blue airplane graphic, beige shorts, blue-and-white sneakers; yellow-and-blue backpack only when appropriate.
 - Voice identity — Achird approved for Indonesian and English.
 
-**Repository limitation:** The approved reference images have been identified and compressed for staging. The image package is prepared, but the binary image files are not yet committed to this repository.
+**Repository status:** The four low-resolution JPEG assets have now been uploaded and verified in `episodes/EP001/assets/image/` on `main`.
 
 ## 3. Asset register
 
 | Asset ID | Asset | Usage | Requirements | Status |
 |---|---|---|---|---|
-| EP001-A001 | Sulaiman everyday character reference pack | All five shots | Approved turnaround, expression and pose references | Approved; low-resolution package prepared, repository upload pending |
-| EP001-A002 | Home garden environment | Shots 01–05 | Warm, safe, simple backyard; vertical 9:16; no people or text; leave clear space for character placement | Concept approved by project owner; low-resolution package prepared, repository upload pending |
+| EP001-A001 | Sulaiman everyday character reference pack | All five shots | Approved turnaround, expression and pose references | Approved; low-resolution JPEG uploaded and verified in `episodes/EP001/assets/image/` |
+| EP001-A002 | Home garden environment | Shots 01–05 | Warm, safe, simple backyard; vertical 9:16; no people or text; leave clear space for character placement | Concept approved by project owner; low-resolution JPEG uploaded and verified in `episodes/EP001/assets/image/` |
 | EP001-A003 | Distant airplane visual | Shot 02 | Small generic passenger airplane silhouette, far away in open sky; no airline marks or readable text | To create / integrate into environment |
 | EP001-A004 | Toy airplane prop | Shots 04–05 | Friendly, simple, colorful preschool toy; coherent shape and colors across both shots; isolated asset preferred | To create |
 | EP001-A005 | Music and sound effects | All shots | Gentle original or properly licensed music; distant airplane ambience; subtle toy-play whoosh | To source/create and license-check |
@@ -47,7 +47,7 @@ Four approved/reference images have been prepared as optimized JPEGs for reposit
 
 The images use JPEG quality 78 and a maximum dimension of 1280 px. The original high-resolution source images remain unchanged. The compressed files are intended as lightweight production references, not final animation renders.
 
-A ZIP package named `baby-boys-EP001-lowres-assets.zip` has been prepared. Its repository upload remains pending.
+The four JPEG files are committed in `episodes/EP001/assets/image/`. GitHub confirms their presence and sizes: garden 154,703 bytes; turnaround 113,298 bytes; expression sheet 213,836 bytes; pose/gesture sheet 234,726 bytes. The ZIP archive itself is not present in the repository; the individual image files are the canonical assets.
 
 ## 5. Visual direction and generation prompts
 
@@ -85,7 +85,7 @@ A single friendly preschool toy airplane, designed as a simple chunky colorful t
 - [x] Garden environment concept approved by project owner.
 - [ ] Distant airplane reads as small and far away.
 - [ ] Toy airplane design is friendly, generic and consistent.
-- [ ] Approved Sulaiman reference images are committed to the repository.
+- [x] Approved Sulaiman reference images are committed to the repository.
 - [ ] No unapproved redesign of Sulaiman.
 - [ ] No logos, unintended text or watermarks.
 - [ ] No unsafe aviation behavior or airport access.
@@ -98,7 +98,7 @@ A single friendly preschool toy airplane, designed as a simple chunky colorful t
 **Stage 05 status:** In progress.  
 **Stage 06 — Animation:** Blocked until all required assets are available and approved.
 
-**Immediate dependencies:** Commit the prepared low-resolution image package to the repository, then create the distant airplane and toy airplane assets. Animation remains blocked until the complete asset set passes review.
+**Immediate dependencies:** Create the distant airplane and toy airplane assets. Animation remains blocked until the complete asset set passes review.
 
 ---
 
