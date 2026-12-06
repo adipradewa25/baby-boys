@@ -1,11 +1,11 @@
 # EP001 — Asset Preparation Plan
 
 **Episode ID:** EP001  
-**Version:** 0.5  
+**Version:** 0.6  
 **Status:** IN PROGRESS — Stage 05  
 **Storyboard:** Approved by project owner  
 **Environment concept:** Approved by project owner  
-**Toy airplane visual direction:** Approved by project owner  
+**Toy airplane visual direction and four-view reference pack:** Approved by project owner  
 **Languages:** Shared visual assets for Indonesian and English versions
 
 ## 1. Preparation objective
@@ -31,7 +31,7 @@ Use the already approved Sulaiman references; do not redesign or regenerate his 
 | EP001-A001 | Sulaiman everyday character reference pack | All five shots | Approved turnaround, expression and pose references | Approved; low-resolution JPEG uploaded and verified in repository |
 | EP001-A002 | Home garden environment | Shots 01–05 | Warm, safe, simple backyard; vertical 9:16; no people or text; leave clear space for character placement | Concept approved by project owner; low-resolution JPEG uploaded and verified in repository |
 | EP001-A003 | Distant airplane visual | Shot 02 | Small generic passenger airplane silhouette, far away in open sky; no airline marks or readable text | Local concept V2 prepared; visual scale matches storyboard; awaiting explicit owner approval |
-| EP001-A004 | Toy airplane prop | Shots 04–05 | Friendly, simple preschool toy; consistent silhouette, colors and details across shots | **Visual design approved by project owner**; four isolated local view renders prepared; cross-view consistency QC and owner acceptance pending |
+| EP001-A004 | Toy airplane prop | Shots 04–05 | Friendly, simple preschool toy; consistent silhouette, colors and details across shots | **Approved by project owner:** overall design and four isolated local view references |
 | EP001-A005 | Music and sound effects | All shots | Gentle original or properly licensed music; distant airplane ambience; subtle toy-play whoosh | To source/create and license-check |
 | EP001-A006 | Subtitle layout reference | All shots | Large high-contrast captions, lower safe area, no obstruction of face or prop | To prepare during edit setup |
 
@@ -72,20 +72,20 @@ A small generic passenger airplane seen far away in a clear bright blue sky, vie
 - Rounded windows and small black wheels with yellow hubs.
 - No real airline branding, manufacturer logo, text or watermark.
 
-Maintain the exact silhouette, proportions, component placement and color distribution across all shots and views. The approved V2 concept image is the design authority. Standalone renders are supporting view references and must not silently override the approved design.
+Maintain the exact silhouette, proportions, component placement and color distribution across all shots and views. The approved V2 concept image is the design authority. The four isolated views are approved as the local visual reference pack for prompt construction and compositing. If any view conflicts with the approved hero concept, follow the hero concept.
 
-### Local working reference files
+### Local approved reference files
 
 **Approved visual concept:**
 - `ep001-toy-airplane-concept-v2.png` — approved overall toy airplane design direction.
 
-**Generated isolated view candidates (PNG with alpha transparency):**
+**Approved four-view reference pack (PNG with alpha transparency):**
 - `ep001-toy-airplane-view-3q-front-v1.png` — front three-quarter view.
 - `ep001-toy-airplane-view-side-v1.png` — side view.
 - `ep001-toy-airplane-view-front-v1.png` — front view.
 - `ep001-toy-airplane-view-rear-v1.png` — rear view.
 
-The four PNGs are local draft references, not final approved production assets. They have transparent alpha channels, but cross-view geometry and small details (including propeller appearance) still require review for consistency. Keep all local image files outside GitHub.
+The project owner approved the four-view reference pack. The images are local prompt/reference assets and are intentionally not committed to GitHub.
 
 Also retained locally:
 - `ep001-distant-airplane-concept-v2.png` — candidate distant-airplane reference; owner approval pending.
@@ -113,13 +113,13 @@ Also retained locally:
 - [x] Garden environment concept approved by project owner.
 - [ ] Distant airplane reads as small and far away; owner approval pending.
 - [x] Toy airplane visual design approved by project owner.
-- [ ] Four isolated toy airplane view renders pass cross-view consistency review and owner approval.
+- [x] Four isolated toy airplane view references approved by project owner.
 - [x] Approved Sulaiman reference images are committed to the repository.
 - [ ] No unapproved redesign of Sulaiman.
 - [ ] No logos, unintended text or watermarks in production assets.
 - [ ] No unsafe aviation behavior or airport access.
 - [ ] Music and sound effects have documented rights.
-- [ ] All assets have stable local filenames and version records.
+- [x] Toy airplane reference files have stable local filenames and version records.
 - [ ] Project owner approves the complete asset set before animation.
 
 ## 9. Gate
@@ -127,7 +127,7 @@ Also retained locally:
 **Stage 05 status:** In progress.  
 **Stage 06 — Animation:** Blocked until all required assets are available and approved.
 
-**Immediate dependencies:** Confirm the distant airplane visual, review the four local toy airplane views for consistency, and source/license-check music and sound effects. Animation remains blocked until the complete asset set passes review.
+**Immediate dependencies:** Confirm the distant airplane visual and source/license-check music and sound effects. Animation remains blocked until the complete asset set passes review.
 
 ---
 
