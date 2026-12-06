@@ -45,7 +45,7 @@ Use only when Sulaiman is pretending to be a pilot or imagining a dream flight. 
 |---|---|---|
 | Everyday turnaround | Front, 3/4 front, side, 3/4 back, back | Approved |
 | Pilot outfit turnaround | Front, 3/4 front, side, 3/4 back, back | Standalone concept generated; review pending |
-| Expression sheet | Happy, laughing, curious, surprised, excited, sad, worried, proud, confused, thoughtful | Combined concept generated; standalone sheet pending |
+| Expression sheet | Happy, laughing, curious, surprised, excited, sad, worried, proud, confused, thoughtful | Standalone concept generated; review pending |
 | Pose sheet | Waving, running, jumping, sitting/reading, observing, pointing, pretend flying | Combined concept generated; standalone sheet pending |
 | Costume reference | Everyday outfit and pilot dress-up outfit | Combined concept generated; detail review pending |
 | Props reference | Yellow-blue backpack, toy airplane, pilot cap, picture book, toy binoculars | Combined concept generated; detail review pending |
@@ -105,5 +105,5 @@ The generated sheet preserves the approved everyday outfit: white shirt with red
 - Pilot dress-up outfit direction: approved.
 - Combined production concept sheet: generated.
 - Standalone everyday turnaround: approved.
-- Standalone pilot turnaround concept: generated; review pending.\n- Standalone expression sheet and pose sheet: pending.
+- Standalone pilot turnaround concept: generated; review pending.\n- Standalone expression sheet concept: generated; review pending.\n- Standalone expression sheet and pose sheet: pending.
 - Voice identity: pending.
