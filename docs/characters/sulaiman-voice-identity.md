@@ -18,7 +18,7 @@ This guide defines Sulaiman's recognizable voice identity for all BABY BOYS epis
 - **Authenticity:** Natural childlike delivery; avoid an exaggerated baby voice or an adult voice pushed into an unnaturally high pitch.
 - **Intelligibility:** Clear words and easy-to-follow phrasing for preschool listeners.
 
-The selected direction is a natural child voice, not an exaggerated cartoon voice or a soft narrator voice. The performer may be an adult voice actor or a suitable synthetic voice. The performance should communicate a believable, kind preschool character without claiming to be an actual child's recording.
+The selected direction is a natural child voice, not an exaggerated cartoon voice or a soft narrator voice. The selected direction is a natural child voice, not an exaggerated cartoon voice or a soft narrator voice. The performer may be an adult voice actor or a suitable synthetic voice. The performance should communicate a believable, kind preschool character without claiming to be an actual child's recording.
 
 ## 3. Personality through voice
 
@@ -128,11 +128,11 @@ When auditioning a voice actor or selecting a synthetic voice, assess:
 
 | Item | Status |
 |---|---|
-| Young boy character voice direction | Proposed |
-| Warm, cheerful, curious personality | Proposed |
-| Indonesian delivery | Proposed |
-| English delivery | Proposed |
-| Emotion performance guide | Draft |
+| Natural child voice, age impression 4–5 | Approved |
+| Balanced, cheerful energy and warm, curious personality | Approved |
+| Indonesian delivery direction | Approved |
+| English delivery direction | Approved |
+| Emotion performance guide | Approved as direction |
 | Voice actor / synthetic voice selection | Pending |
 | Final voice sample approval | Pending |
 
