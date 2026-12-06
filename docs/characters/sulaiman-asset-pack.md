@@ -2,7 +2,7 @@
 
 **Character ID:** CHAR-001  
 **Brand:** BABY BOYS  
-**Status:** Everyday turnaround, expression sheet, pose sheet, and pilot outfit turnaround approved
+**Status:** Visual character references approved; Achird bilingual voice selection approved
 
 ## 1. Purpose
 
@@ -50,7 +50,7 @@ Use only when Sulaiman is pretending to be a pilot or imagining a dream flight. 
 | Costume reference | Everyday outfit and pilot dress-up outfit | Combined concept generated; detail review pending |
 | Props reference | Yellow-blue backpack, toy airplane, pilot cap, picture book, toy binoculars | Combined concept generated; detail review pending |
 | Color/material reference | Hair, skin, eyes, clothing, shoes, accessories | Provisional; sample from approved master artwork |
-| Voice guide | Indonesian and English performance direction | Identity approved; casting and sample pending |
+| Voice guide | Indonesian and English performance direction and selected TTS voice | Approved — Achird (`id-ID-Chirp3-HD-Achird`, `en-US-Chirp3-HD-Achird`) |
 | Prompt package | Master prompt, shot prompt pattern, negative constraints | Working draft in this document |
 
 ## 5. Approved everyday turnaround
@@ -106,4 +106,7 @@ The generated sheet preserves the approved everyday outfit: white shirt with red
 - Combined production concept sheet: generated.
 - Standalone everyday turnaround: approved.
 - Standalone pilot outfit turnaround: approved by project owner.\n- Standalone expression sheet: approved by project owner.\n- Standalone pose-and-gesture concept: approved by project owner.\n- Standalone expression sheet and pose sheet: pending.
-- Voice identity: natural child voice, balanced cheerful energy — approved. Voice actor/synthetic voice selection and sample approval pending.
+- Voice identity direction: natural child voice, balanced cheerful energy — approved.
+- Production voice: Google Cloud TTS Chirp 3 HD Achird — approved by project owner for Indonesian and English.
+- Voice IDs: `id-ID-Chirp3-HD-Achird` and `en-US-Chirp3-HD-Achird`.
+- Additional storytelling test: not required by project owner.
