@@ -45,8 +45,8 @@ Use only when Sulaiman is pretending to be a pilot or imagining a dream flight. 
 |---|---|---|
 | Everyday turnaround | Front, 3/4 front, side, 3/4 back, back | Approved |
 | Pilot outfit turnaround | Front, 3/4 front, side, 3/4 back, back | Standalone concept generated; review pending |
-| Expression sheet | Happy, laughing, curious, surprised, excited, sad, worried, proud, confused, thoughtful | Standalone concept generated; review pending |
-| Pose sheet | Waving, running, jumping, sitting/reading, observing, pointing, pretend flying | Combined concept generated; standalone sheet pending |
+| Expression sheet | Happy, laughing, curious, surprised, excited, sad, worried, proud, confused, thoughtful | Approved by project owner |
+| Pose sheet | Waving, running, jumping, sitting/reading, observing, pointing, pretend flying | Standalone concept generated; review pending |
 | Costume reference | Everyday outfit and pilot dress-up outfit | Combined concept generated; detail review pending |
 | Props reference | Yellow-blue backpack, toy airplane, pilot cap, picture book, toy binoculars | Combined concept generated; detail review pending |
 | Color/material reference | Hair, skin, eyes, clothing, shoes, accessories | Provisional; sample from approved master artwork |
@@ -64,7 +64,7 @@ The standalone everyday turnaround has been reviewed and approved by the project
 
 The generated sheet preserves the approved everyday outfit: white shirt with red sleeves and airplane graphic, beige shorts, blue-and-white sneakers, and yellow-blue backpack. The approved outfit is a white shirt with red sleeves and airplane graphic, beige shorts, blue-and-white sneakers, and yellow-blue backpack. Preserve the same hair silhouette, face, childlike proportions, and costume construction in future production references.
 
-## 6. Pilot outfit turnaround concept\n\nA standalone pilot-outfit turnaround concept has been generated with five views: front, three-quarter front, side, three-quarter back, and back. It uses a navy uniform, white shirt and dark tie, gold sleeve stripes and buttons, a navy cap with gold wing emblem, and dark shoes. This is a review candidate only; do not mark it as an approved production master until the project owner approves it.\n\n## 7. Continuity rules
+## 6. Pilot outfit turnaround concept\n\nA standalone pilot-outfit turnaround concept has been generated with five views: front, three-quarter front, side, three-quarter back, and back. It uses a navy uniform, white shirt and dark tie, gold sleeve stripes and buttons, a navy cap with gold wing emblem, and dark shoes. This is a review candidate only; do not mark it as an approved production master until the project owner approves it.\n\n## 7. Pose and gesture sheet concept\n\nA standalone pose-and-gesture concept has been generated. It includes neutral standing, hands on hips, waving, pointing, thumbs-up, looking upward, reading, writing, computer learning, block play, pretend airplane play, ball play, running, jumping, observing, peeking, helping, contextual emotional body poses, resting, listening, talking, and playing with a friend. Optional hand gestures and props are included as production references. The sheet is a review candidate until approved. Keep body proportions, face, hair, and clothing consistent with the approved everyday turnaround. Pilot poses must use the pilot dress-up outfit only in pretend-play scenes.\n\n## 8. Continuity rules
 
 1. Preserve Sulaiman's face shape, cheeks, eyes, hair silhouette, and hair color.
 2. Keep his apparent age and preschool body proportions consistent.
@@ -75,11 +75,11 @@ The generated sheet preserves the approved everyday outfit: white shirt with red
 7. Do not portray Sulaiman operating a real aircraft or performing real aviation procedures.
 8. Use approved reference artwork in every generation involving Sulaiman; do not rely on text prompts alone when image references are supported.
 
-## 8. Master prompt — working version
+## 9. Master prompt — working version
 
 > Create Sulaiman, the same original preschool boy character from the approved BABY BOYS character reference. He is approximately four years old, with a rounded friendly face, slightly chubby cheeks, large expressive dark-brown eyes, and fluffy slightly wavy brown hair. Preserve his exact facial identity, hairstyle silhouette, childlike proportions, and warm cheerful personality. Use polished, original stylized 3D family-animation rendering, soft appealing shapes, expressive facial animation, warm cinematic lighting, and clean detailed materials. For everyday scenes, use his white T-shirt with red sleeves and blue airplane graphic, beige shorts, and blue-and-white sneakers; add his yellow-and-blue backpack when appropriate. Only dress him in the navy-blue pilot outfit and navy cap with gold wing emblem when he is pretending to be a pilot or imagining a dream flight. Keep the character recognizable and consistent with the supplied reference.
 
-## 9. Negative constraints
+## 10. Negative constraints
 
 - Do not change the character's face, eye shape, hair color, or hairstyle.
 - Do not age Sulaiman up into a school-age child or teenager.
@@ -89,7 +89,7 @@ The generated sheet preserves the approved everyday outfit: white shirt with red
 - Do not add facial hair, adult proportions, aggressive expressions, or frightening details.
 - Do not reproduce a known copyrighted character or a studio-specific character design.
 
-## 10. Asset approval workflow
+## 11. Asset approval workflow
 
 1. Generate clean, separate reference sheets for turnaround, expressions, and poses.
 2. Review anatomy, costume details, and consistency against the approved concept.
@@ -97,7 +97,7 @@ The generated sheet preserves the approved everyday outfit: white shirt with red
 4. Keep approved master references unchanged; create revisions as new versions.
 5. Use the same approved references for Indonesian and English versions.
 
-## 11. Approval record
+## 12. Approval record
 
 - Character name and premise: approved.
 - Face and hair concept: approved.
@@ -105,5 +105,5 @@ The generated sheet preserves the approved everyday outfit: white shirt with red
 - Pilot dress-up outfit direction: approved.
 - Combined production concept sheet: generated.
 - Standalone everyday turnaround: approved.
-- Standalone pilot turnaround concept: generated; review pending.\n- Standalone expression sheet concept: generated; review pending.\n- Standalone expression sheet and pose sheet: pending.
+- Standalone pilot turnaround concept: generated; review status to be confirmed.\n- Standalone expression sheet: approved by project owner.\n- Standalone pose-and-gesture concept: generated; review pending.\n- Standalone expression sheet and pose sheet: pending.
 - Voice identity: pending.
