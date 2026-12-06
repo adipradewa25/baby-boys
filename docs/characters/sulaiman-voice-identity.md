@@ -2,8 +2,8 @@
 
 **Character ID:** CHAR-001  
 **Brand:** BABY BOYS  
-**Version:** 1.0  
-**Status:** Voice identity direction approved; voice selection and sample approval pending
+**Version:** 1.1  
+**Status:** Voice identity direction and Achird voice selection approved by project owner
 
 ## 1. Purpose
 
@@ -124,16 +124,29 @@ When auditioning a voice actor or selecting a synthetic voice, assess:
 
 > “Hi! My name is Sulaiman. I love airplanes! Wow, look up there! Where do you think that airplane is going? Let's find out together!”
 
-## 12. Approval record
+## 12. Approved voice selection and approval record
+
+**Selected production route:** AI-generated voice  
+**Platform:** Google Cloud Text-to-Speech — Chirp 3 HD
+
+| Language | Approved voice ID |
+|---|---|
+| Indonesian | `id-ID-Chirp3-HD-Achird` |
+| English | `en-US-Chirp3-HD-Achird` |
+
+The project owner has selected Achird as Sulaiman's sole voice for both language tracks and has explicitly decided not to conduct an additional storytelling test. Alnilam and Puck are not selected. The existing voice performance direction remains in force; keep the same character identity, warmth, balanced energy, and clear articulation across both languages.
 
 | Item | Status |
 |---|---|
-| Natural child voice, age impression 4–5 | Approved |
+| Natural child voice direction, age impression 4–5 | Approved as performance direction |
 | Balanced, cheerful energy and warm, curious personality | Approved |
 | Indonesian delivery direction | Approved |
 | English delivery direction | Approved |
 | Emotion performance guide | Approved as direction |
-| Voice actor / synthetic voice selection | Pending |
-| Final voice sample approval | Pending |
+| AI voice platform | Google Cloud TTS Chirp 3 HD selected |
+| Indonesian voice | **Approved — Achird** |
+| English voice | **Approved — Achird** |
+| Additional storytelling test | Not required by project owner |
+| Final voice selection | **Approved by project owner** |
 
 **Voice principle:** Sulaiman should sound like the same little boy in every language and every episode—curious, kind, cheerful, and full of wonder.
