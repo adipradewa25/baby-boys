@@ -2,18 +2,18 @@
 
 **Character ID:** CHAR-001  
 **Brand:** BABY BOYS  
-**Status:** Approved visual direction; production references in preparation
+**Status:** Approved visual direction; first standalone turnaround concept generated
 
 ## 1. Purpose
 
 This document defines the reusable visual asset requirements for Sulaiman. It is the companion to [Sulaiman's character profile](./sulaiman.md).
 
-The approved concept artwork establishes the character's visual direction. It is a visual guide, not a substitute for clean, individually rendered production reference files.
+Approved concept artwork establishes the character's visual direction. Combined concept sheets are planning references; standalone production sheets are required for reliable reuse.
 
 ## 2. Locked character identity
 
 - Preschool boy, approximately 4 years old.
-- Rounded face and slightly chubby cheeks.
+- Rounded, friendly face and slightly chubby cheeks.
 - Large, expressive dark-brown eyes.
 - Fluffy, slightly wavy brown hair.
 - Cheerful, curious, kind, imaginative personality.
@@ -23,7 +23,7 @@ The approved concept artwork establishes the character's visual direction. It is
 
 ### Everyday outfit — default
 
-- White T-shirt with red sleeves and a playful airplane graphic.
+- White T-shirt with red sleeves and a playful blue airplane graphic.
 - Beige/tan shorts.
 - Blue casual sneakers with white details.
 - Yellow backpack with blue accents when appropriate for an outing.
@@ -39,21 +39,32 @@ Use this outfit for ordinary daily scenes, home, friendship, and most adventures
 
 Use only when Sulaiman is pretending to be a pilot or imagining a dream flight. The uniform is not his everyday outfit.
 
-## 4. Required production assets
+## 4. Required production assets and status
 
 | Asset | Required views/content | Status |
 |---|---|---|
-| Everyday turnaround | Front, 3/4 front, side, 3/4 back, back | Concept sheet generated; clean master pending |
-| Pilot outfit turnaround | Front, 3/4 front, side, 3/4 back, back | Concept sheet generated; clean master pending |
-| Expression sheet | Happy, laughing, curious, surprised, excited, sad, worried, proud, confused, thoughtful | Concept sheet generated; clean master pending |
-| Pose sheet | Waving, running, jumping, sitting/reading, observing, pointing, pretend flying | Concept sheet generated; clean master pending |
-| Costume reference | Everyday outfit and pilot dress-up outfit | Concept sheet generated; detail review pending |
-| Props reference | Yellow-blue backpack, toy airplane, pilot cap, picture book, toy binoculars | Concept sheet generated; detail review pending |
+| Everyday turnaround | Front, 3/4 front, side, 3/4 back, back | Standalone concept generated; review pending |
+| Pilot outfit turnaround | Front, 3/4 front, side, 3/4 back, back | Pending |
+| Expression sheet | Happy, laughing, curious, surprised, excited, sad, worried, proud, confused, thoughtful | Combined concept generated; standalone sheet pending |
+| Pose sheet | Waving, running, jumping, sitting/reading, observing, pointing, pretend flying | Combined concept generated; standalone sheet pending |
+| Costume reference | Everyday outfit and pilot dress-up outfit | Combined concept generated; detail review pending |
+| Props reference | Yellow-blue backpack, toy airplane, pilot cap, picture book, toy binoculars | Combined concept generated; detail review pending |
 | Color/material reference | Hair, skin, eyes, clothing, shoes, accessories | Provisional; sample from approved master artwork |
 | Voice guide | Indonesian and English performance direction | Pending |
-| Prompt package | Master prompt, shot prompt pattern, negative constraints | Pending |
+| Prompt package | Master prompt, shot prompt pattern, negative constraints | Working draft in this document |
 
-## 5. Continuity rules
+## 5. Everyday turnaround review notes
+
+The standalone everyday turnaround concept contains five views:
+1. Front.
+2. Three-quarter front.
+3. Side.
+4. Three-quarter back.
+5. Back.
+
+The generated sheet preserves the approved everyday outfit: white shirt with red sleeves and airplane graphic, beige shorts, blue-and-white sneakers, and yellow-blue backpack. Review the proportions, backpack construction, shirt graphic, and hair silhouette before treating this as a locked production master.
+
+## 6. Continuity rules
 
 1. Preserve Sulaiman's face shape, cheeks, eyes, hair silhouette, and hair color.
 2. Keep his apparent age and preschool body proportions consistent.
@@ -61,14 +72,14 @@ Use only when Sulaiman is pretending to be a pilot or imagining a dream flight. 
 4. Use the pilot outfit only for pretend play or imagination scenes.
 5. Do not change signature clothing colors or accessories without an approved design revision.
 6. Keep the 3D style, materials, and lighting language consistent across scenes.
-7. Do not add realistic aviation operation or portray Sulaiman operating a real aircraft.
-8. Use the approved reference image as a visual guide for every generation; do not rely on text prompts alone when image references are supported.
+7. Do not portray Sulaiman operating a real aircraft or performing real aviation procedures.
+8. Use approved reference artwork in every generation involving Sulaiman; do not rely on text prompts alone when image references are supported.
 
-## 6. Master prompt — working version
+## 7. Master prompt — working version
 
-> Create Sulaiman, the same original preschool boy character from the approved BABY BOYS character reference. He is approximately four years old, with a rounded friendly face, slightly chubby cheeks, large expressive dark-brown eyes, and fluffy slightly wavy brown hair. Preserve his exact facial identity, hairstyle silhouette, childlike proportions, and warm cheerful personality. Use polished, original stylized 3D family-animation rendering, soft appealing shapes, expressive facial animation, warm cinematic lighting, and clean detailed materials. For everyday scenes, use his white T-shirt with red sleeves and airplane graphic, beige shorts, and blue sneakers; add his yellow-and-blue backpack when appropriate. Only dress him in the navy-blue pilot outfit and navy cap with gold wing emblem when he is pretending to be a pilot or imagining a dream flight. Keep the character recognizable and consistent with the supplied reference.
+> Create Sulaiman, the same original preschool boy character from the approved BABY BOYS character reference. He is approximately four years old, with a rounded friendly face, slightly chubby cheeks, large expressive dark-brown eyes, and fluffy slightly wavy brown hair. Preserve his exact facial identity, hairstyle silhouette, childlike proportions, and warm cheerful personality. Use polished, original stylized 3D family-animation rendering, soft appealing shapes, expressive facial animation, warm cinematic lighting, and clean detailed materials. For everyday scenes, use his white T-shirt with red sleeves and blue airplane graphic, beige shorts, and blue-and-white sneakers; add his yellow-and-blue backpack when appropriate. Only dress him in the navy-blue pilot outfit and navy cap with gold wing emblem when he is pretending to be a pilot or imagining a dream flight. Keep the character recognizable and consistent with the supplied reference.
 
-## 7. Negative constraints
+## 8. Negative constraints
 
 - Do not change the character's face, eye shape, hair color, or hairstyle.
 - Do not age Sulaiman up into a school-age child or teenager.
@@ -78,19 +89,21 @@ Use only when Sulaiman is pretending to be a pilot or imagining a dream flight. 
 - Do not add facial hair, adult proportions, aggressive expressions, or frightening details.
 - Do not reproduce a known copyrighted character or a studio-specific character design.
 
-## 8. Asset approval workflow
+## 9. Asset approval workflow
 
 1. Generate clean, separate reference sheets for turnaround, expressions, and poses.
 2. Review anatomy, costume details, and consistency against the approved concept.
-3. Correct any mismatches before using the references in episode production.
+3. Correct mismatches before using references in episode production.
 4. Keep approved master references unchanged; create revisions as new versions.
 5. Use the same approved references for Indonesian and English versions.
 
-## 9. Approval record
+## 10. Approval record
 
 - Character name and premise: approved.
 - Face and hair concept: approved.
 - Everyday outfit direction: approved.
 - Pilot dress-up outfit direction: approved.
-- Initial combined production concept sheet: generated for reference.
-- Clean standalone production masters: pending further review and preparation.
+- Combined production concept sheet: generated.
+- Standalone everyday turnaround concept: generated; review pending.
+- Standalone pilot turnaround, expression sheet, and pose sheet: pending.
+- Voice identity: pending.
