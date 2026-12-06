@@ -2,8 +2,8 @@
 
 **Character ID:** CHAR-001  
 **Brand:** BABY BOYS  
-**Version:** 1.0  
-**Status:** AI voice route and Google Cloud TTS Chirp 3 HD selected; candidate auditions and sample approval pending
+**Version:** 1.1  
+**Status:** Achird selected and approved by project owner for Indonesian and English production
 
 ## 1. Objective
 
@@ -23,7 +23,7 @@ See [Sulaiman Voice Identity Guide](./sulaiman-voice-identity.md) for the full p
 **Selected route:** AI-generated voice  
 **Selected platform:** Google Cloud Text-to-Speech — Chirp 3: HD voices
 
-The platform is selected for auditioning, not yet approved as the final Sulaiman voice. The actual voice must pass Indonesian and English listening tests.
+The platform and selected voice are approved for Sulaiman production by the project owner. The selected voice IDs are `id-ID-Chirp3-HD-Achird` for Indonesian and `en-US-Chirp3-HD-Achird` for English. No further audition is required by the project owner.
 
 Official references:
 - [Chirp 3: HD documentation](https://docs.cloud.google.com/text-to-speech/docs/chirp3-hd)
@@ -37,9 +37,9 @@ Audition the following male voice names in both locales. These are candidate voi
 
 | Candidate | Indonesian voice | English voice |
 |---|---|---|
-| A — Alnilam | id-ID-Chirp3-HD-Alnilam | en-US-Chirp3-HD-Alnilam |
-| B — Achird | id-ID-Chirp3-HD-Achird | en-US-Chirp3-HD-Achird |
-| C — Puck | id-ID-Chirp3-HD-Puck | en-US-Chirp3-HD-Puck |
+| A — Alnilam | id-ID-Chirp3-HD-Alnilam | en-US-Chirp3-HD-Alnilam | Not selected |
+| B — Achird | id-ID-Chirp3-HD-Achird | en-US-Chirp3-HD-Achird | **Selected and approved** |
+| C — Puck | id-ID-Chirp3-HD-Puck | en-US-Chirp3-HD-Puck | Not selected |
 
 Confirm availability in the current voice catalogue before synthesis; voice catalogues can change.
 
@@ -130,15 +130,20 @@ Additional checks:
 - Can the voice be reproduced reliably in future episodes?
 - Are commercial rights and usage permissions documented?
 
-## 8. Approval gates
+## 8. Approval record and production gates
 
-1. Confirm AI-generated voice or human voice actor route.
-2. Select up to three candidate voices.
-3. Generate or record the two audition scripts for each candidate.
-4. Compare both languages using the scorecard.
-5. Select one candidate and document the exact voice/service/model/settings or performer agreement.
-6. Approve and archive the final Indonesian and English samples.
-7. Use the approved samples and settings as the voice reference for future episodes.
+The project owner selected Achird as the sole production voice and explicitly chose not to conduct another audition. The emotional-range samples were generated and reviewed; no additional storytelling test is required.
+
+| Item | Approved selection |
+|---|---|
+| Production route | AI-generated voice |
+| Platform | Google Cloud Text-to-Speech — Chirp 3 HD |
+| Indonesian voice | `id-ID-Chirp3-HD-Achird` |
+| English voice | `en-US-Chirp3-HD-Achird` |
+| Other candidates | Alnilam and Puck not selected |
+| Further audition | Not required by project owner |
+
+Use these exact voice IDs as Sulaiman's production voice reference. Keep the approved performance direction in this guide and the Voice Identity Guide. Any future change to the voice requires a new project-owner decision.
 
 ## 9. Rights and safety
 
@@ -154,10 +159,10 @@ Additional checks:
 | Voice identity direction | Approved |
 | Natural child voice | Approved |
 | Balanced cheerful energy | Approved |
-| Casting route | AI-generated voice selected |\n| TTS platform | Google Cloud TTS Chirp 3 HD selected |\n| Candidate voice selection | Pending |
-| Candidate voice selection | Pending |
-| Indonesian audition sample | Pending |
-| English audition sample | Pending |
-| Final voice approval | Pending |
+| Casting route | AI-generated voice selected |\n| TTS platform | Google Cloud TTS Chirp 3 HD selected |\n| Candidate voice selection | **Approved — Achird** |
+| Indonesian production voice | **Approved — `id-ID-Chirp3-HD-Achird`** |
+| English production voice | **Approved — `en-US-Chirp3-HD-Achird`** |
+| Further audition | Not required |
+| Final voice approval | **Approved by project owner** |
 
 **Casting principle:** Choose the voice that feels like the same warm, curious little boy in both languages and can be reproduced consistently and lawfully throughout the series.
