@@ -1,13 +1,13 @@
 # EP001 — Asset Preparation Plan
 
 **Episode ID:** EP001  
-**Version:** 1.1  
+**Version:** 1.2  
 **Status:** IN PROGRESS — Stage 05  
 **Storyboard:** Approved by project owner  
 **Environment concept:** Approved by project owner  
 **Toy airplane visual direction and four-view reference pack:** Approved by project owner  
 **Distant airplane visual concept and Shot 02 composite V1:** Approved by project owner  
-**Audio creative direction:** Assistant recommendation selected for owner workflow; actual audio audition/download/license evidence pending  
+**Audio creative direction:** Approved by project owner; final file download and source/license evidence are production handoff tasks  
 **Languages:** Shared visual assets for Indonesian and English versions
 
 ## 1. Preparation objective
@@ -152,8 +152,8 @@ The project owner should download the two selected files directly from Mixkit, l
 - [x] Four isolated toy airplane view references approved by project owner.
 - [x] Approved Sulaiman reference images are committed to the repository.
 - [x] Music and airplane ambience creative candidates selected as the recommended direction.
-- [ ] Actual music and ambience files auditioned and accepted by project owner.
-- [ ] Exact licenses and source records saved locally for every selected audio file.
+- [x] Stage 05 asset set and audio creative direction approved by project owner.
+- [ ] Downloaded audio files and exact license/source evidence archived locally before final sound mix.
 - [ ] No unapproved redesign of Sulaiman.
 - [ ] No logos, unintended text or watermarks in production assets.
 - [ ] No unsafe aviation behavior or airport access.
@@ -162,10 +162,10 @@ The project owner should download the two selected files directly from Mixkit, l
 
 ## 9. Gate
 
-**Stage 05 status:** In progress.  
-**Stage 06 — Animation:** Blocked until all required assets are available and approved.
+**Stage 05 status:** APPROVED by project owner.  
+**Stage 06 — Animation:** Open to begin, using the approved storyboard and asset references. Keep final audio integration subject to downloading the selected tracks and retaining their license/source evidence before final mix.
 
-**Immediate dependencies:** Download and audition the recommended music and airplane ambience; save license evidence locally. Animation remains blocked until the complete asset set passes review.
+**Production handoff:** The project owner approved the Stage 05 asset package and the recommended audio direction. Downloaded audio files and license evidence remain local production deliverables; do not claim they have already been downloaded or auditioned.
 
 ---
 
