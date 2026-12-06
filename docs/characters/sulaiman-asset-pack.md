@@ -50,7 +50,7 @@ Use only when Sulaiman is pretending to be a pilot or imagining a dream flight. 
 | Costume reference | Everyday outfit and pilot dress-up outfit | Combined concept generated; detail review pending |
 | Props reference | Yellow-blue backpack, toy airplane, pilot cap, picture book, toy binoculars | Combined concept generated; detail review pending |
 | Color/material reference | Hair, skin, eyes, clothing, shoes, accessories | Provisional; sample from approved master artwork |
-| Voice guide | Indonesian and English performance direction | Identity approved; voice selection/sample pending |
+| Voice guide | Indonesian and English performance direction | Identity approved; casting and sample pending |
 | Prompt package | Master prompt, shot prompt pattern, negative constraints | Working draft in this document |
 
 ## 5. Approved everyday turnaround
