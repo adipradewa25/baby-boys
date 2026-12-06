@@ -1,8 +1,8 @@
 # EP001 — Aku Ingin Menjadi Pilot! / I Want to Be a Pilot!
 
 **Episode ID:** EP001  
-**Status:** PROPOSED — awaiting project-owner approval  
-**Version:** 0.1  
+**Status:** APPROVED — project owner  
+**Version:** 1.0  
 **Brand:** BABY BOYS  
 **Target audience:** Children aged 2–5  
 **Target duration:** 30–45 seconds  
@@ -77,7 +77,7 @@ Create separate Indonesian and English voice-over tracks after the two scripts a
 
 ## 5. Research and safety
 
-**Real-world factual claims:** None planned at brief stage.
+**Real-world factual claims:** None planned.
 
 **Safety considerations:**
 - Sulaiman only observes an airplane from a safe everyday setting.
@@ -91,17 +91,17 @@ Create separate Indonesian and English voice-over tracks after the two scripts a
 
 | Gate | Status |
 |---|---|
-| Story premise | Proposed |
-| Episode brief | Awaiting project-owner approval |
+| Story premise | Approved |
+| Episode brief | **Approved by project owner** |
 | Research/fact check | Not required unless factual claims are added |
-| Indonesian script | Not started |
-| English adaptation | Not started |
-| Storyboard | Not started |
+| Indonesian script | Draft 0.1 — awaiting approval |
+| English adaptation | Draft 0.1 — awaiting approval |
+| Storyboard | Not started — blocked until scripts approved |
 | Asset preparation | Not started |
 | Voice-over | Not started |
 | Animation/edit/QC | Not started |
 
-**Next step after brief approval:** Stage 03 — write the Indonesian script and natural English adaptation using the approved Achird voice identity.
+**Next step:** Review and approve both language scripts before Stage 04 — Storyboard.
 
 ---
 
