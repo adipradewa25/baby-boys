@@ -27,7 +27,7 @@ Use the already approved Sulaiman references; do not redesign or regenerate his 
 | Asset ID | Asset | Usage | Requirements | Status |
 |---|---|---|---|---|
 | EP001-A001 | Sulaiman everyday character reference pack | All five shots | Approved turnaround, expression and pose references | Approved reference exists; image files need to be staged |
-| EP001-A002 | Home garden environment | Shots 01–05 | Warm, safe, simple backyard; vertical 9:16; no people or text; leave clear space for character placement | To create |
+| EP001-A002 | Home garden environment | Shots 01–05 | Warm, safe, simple backyard; vertical 9:16; no people or text; leave clear space for character placement | Concept generated in this conversation; review and approval pending |
 | EP001-A003 | Distant airplane visual | Shot 02 | Small generic passenger airplane silhouette, far away in open sky; no airline marks or readable text | To create / integrate into environment |
 | EP001-A004 | Toy airplane prop | Shots 04–05 | Friendly, simple, colorful preschool toy; coherent shape and colors across both shots; isolated asset preferred | To create |
 | EP001-A005 | Music and sound effects | All shots | Gentle original or properly licensed music; distant airplane ambience; subtle toy-play whoosh | To source/create and license-check |
@@ -47,7 +47,7 @@ A small generic passenger airplane seen far away in a clear bright blue sky, vie
 
 A single friendly preschool toy airplane, designed as a simple chunky colorful toy with rounded safe-looking edges, smooth plastic material, blue main body with white wings and small yellow accents. Three-quarter view, entire toy visible, centered, isolated on a clean transparent background if supported. Original generic toy design, no brand, no text, no logo, no watermark, no sharp parts, no realistic cockpit controls. Consistent shape and color are required in every shot where it appears.
 
-## 5. Character compositing rules
+## 5. Generated concept status\n\n- **EP001-A002 home garden:** A vertical 9:16 garden environment concept has been generated in this conversation. It provides an open sky area in the upper half and a clear lawn foreground for later character compositing. It is a concept only and has not yet been approved or committed as a production source asset.\n- **EP001-A003 distant airplane:** Not generated yet.\n- **EP001-A004 toy airplane:** Not generated yet.\n\n## 6. Character compositing rules
 
 - Do not generate Sulaiman until approved character reference images are available in the active image-generation workflow.
 - Attach the approved everyday turnaround as the primary identity reference.
@@ -56,7 +56,7 @@ A single friendly preschool toy airplane, designed as a simple chunky colorful t
 - Sulaiman wears his everyday outfit in every EP001 shot; no pilot dress-up uniform.
 - Inspect face, hair silhouette, proportions, clothing graphic, hands and prop interaction before accepting any render.
 
-## 6. Audio asset requirements
+## 7. Audio asset requirements
 
 - Indonesian voice: `id-ID-Chirp3-HD-Achird`.
 - English voice: `en-US-Chirp3-HD-Achird`.
@@ -65,7 +65,7 @@ A single friendly preschool toy airplane, designed as a simple chunky colorful t
 - Avoid cockpit alerts, radio chatter, takeoff procedure sounds or anything suggesting that Sulaiman is operating an aircraft.
 - Music and effects must be original or properly licensed; record source and license in the asset log.
 
-## 7. Asset acceptance checklist
+## 8. Asset acceptance checklist
 
 - [ ] Garden environment approved for visual style, composition and continuity.
 - [ ] Distant airplane reads as small and far away.
@@ -78,7 +78,7 @@ A single friendly preschool toy airplane, designed as a simple chunky colorful t
 - [ ] All assets have stable filenames and version records.
 - [ ] Project owner approves the complete asset set before animation.
 
-## 8. Gate
+## 9. Gate
 
 **Stage 05 status:** In progress.  
 **Stage 06 — Animation:** Blocked until all required assets are available and approved.
