@@ -2,8 +2,8 @@
 
 **Title:** I Want to Be a Pilot!  
 **Episode ID:** EP001  
-**Version:** 0.1  
-**Status:** DRAFT — awaiting project-owner approval  
+**Version:** 1.0  
+**Status:** APPROVED — project owner  
 **Target duration:** Approx. 40 seconds  
 **Voice:** Google Cloud TTS Chirp 3 HD — `en-US-Chirp3-HD-Achird`
 
@@ -39,5 +39,5 @@ Sulaiman sounds warm, cheerful, spontaneous, and curious. Use short phrases, nat
 
 ## Gate
 
-**Script status:** Awaiting project-owner approval.  
-**Storyboard:** Not started; proceed after both language scripts are approved.
+**Script status:** Approved by project owner — v1.0.  
+**Storyboard:** Draft 0.1 — awaiting project-owner approval.
