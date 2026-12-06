@@ -1,11 +1,12 @@
 # EP001 — Asset Preparation Plan
 
 **Episode ID:** EP001  
-**Version:** 0.6  
+**Version:** 0.7  
 **Status:** IN PROGRESS — Stage 05  
 **Storyboard:** Approved by project owner  
 **Environment concept:** Approved by project owner  
 **Toy airplane visual direction and four-view reference pack:** Approved by project owner  
+**Distant airplane visual concept:** Approved by project owner  
 **Languages:** Shared visual assets for Indonesian and English versions
 
 ## 1. Preparation objective
@@ -30,7 +31,7 @@ Use the already approved Sulaiman references; do not redesign or regenerate his 
 |---|---|---|---|---|
 | EP001-A001 | Sulaiman everyday character reference pack | All five shots | Approved turnaround, expression and pose references | Approved; low-resolution JPEG uploaded and verified in repository |
 | EP001-A002 | Home garden environment | Shots 01–05 | Warm, safe, simple backyard; vertical 9:16; no people or text; leave clear space for character placement | Concept approved by project owner; low-resolution JPEG uploaded and verified in repository |
-| EP001-A003 | Distant airplane visual | Shot 02 | Small generic passenger airplane silhouette, far away in open sky; no airline marks or readable text | Local concept V2 prepared; visual scale matches storyboard; awaiting explicit owner approval |
+| EP001-A003 | Distant airplane visual | Shot 02 | Small generic passenger airplane silhouette, far away in open sky; no airline marks or readable text | **Visual concept V2 approved by project owner**; local reference only, not a final isolated production asset |
 | EP001-A004 | Toy airplane prop | Shots 04–05 | Friendly, simple preschool toy; consistent silhouette, colors and details across shots | **Approved by project owner:** overall design and four isolated local view references |
 | EP001-A005 | Music and sound effects | All shots | Gentle original or properly licensed music; distant airplane ambience; subtle toy-play whoosh | To source/create and license-check |
 | EP001-A006 | Subtitle layout reference | All shots | Large high-contrast captions, lower safe area, no obstruction of face or prop | To prepare during edit setup |
@@ -58,7 +59,12 @@ The approved concept is a bright, welcoming stylized 3D backyard with a large op
 
 ### EP001-A003 — Distant airplane
 
-A small generic passenger airplane seen far away in a clear bright blue sky, viewed from the ground. The aircraft occupies only a tiny portion of the frame and is a simple recognizable silhouette with no airline branding, registration text or readable markings. Soft stylized 3D family-animation look, gentle daylight, peaceful atmosphere. The airplane is clearly distant and safely high above the horizon. No cockpit view, controls, airport infrastructure, dramatic action, logos or watermark. Create as a separate visual element where possible so it can be composited into the approved garden shot.
+The project owner approved the V2 visual concept for Shot 02. It shows a small generic passenger airplane high in a clear blue sky above a peaceful residential garden. Keep the aircraft small in frame and visibly distant. The concept is a visual reference for composition and scale, not a final isolated airplane PNG. No airline branding, registration text or readable markings. No cockpit view, controls, airport infrastructure or dramatic action.
+
+**Local approved concept reference:**
+- `ep001-distant-airplane-concept-v2.png` — approved visual concept for Shot 02; stored locally and not committed to GitHub.
+
+If a separate airplane cutout is needed for compositing, create it as a new local production asset while preserving the approved distant scale and generic appearance.
 
 ### EP001-A004 — Toy airplane
 
@@ -87,9 +93,7 @@ Maintain the exact silhouette, proportions, component placement and color distri
 
 The project owner approved the four-view reference pack. The images are local prompt/reference assets and are intentionally not committed to GitHub.
 
-Also retained locally:
-- `ep001-distant-airplane-concept-v2.png` — candidate distant-airplane reference; owner approval pending.
-- Additional multi-view toy airplane sheets — working reference only; not final production assets and generated labels/palette text are not authoritative.
+Additional multi-view toy airplane sheets are working references only; they are not final production assets and generated labels/palette text are not authoritative.
 
 ## 6. Character compositing rules
 
@@ -111,7 +115,8 @@ Also retained locally:
 ## 8. Asset acceptance checklist
 
 - [x] Garden environment concept approved by project owner.
-- [ ] Distant airplane reads as small and far away; owner approval pending.
+- [x] Distant airplane visual concept V2 approved by project owner.
+- [ ] Final Shot 02 composite / isolated production asset prepared and checked at storyboard scale.
 - [x] Toy airplane visual design approved by project owner.
 - [x] Four isolated toy airplane view references approved by project owner.
 - [x] Approved Sulaiman reference images are committed to the repository.
@@ -119,7 +124,7 @@ Also retained locally:
 - [ ] No logos, unintended text or watermarks in production assets.
 - [ ] No unsafe aviation behavior or airport access.
 - [ ] Music and sound effects have documented rights.
-- [x] Toy airplane reference files have stable local filenames and version records.
+- [x] Toy airplane and distant airplane concept references have stable local filenames and version records.
 - [ ] Project owner approves the complete asset set before animation.
 
 ## 9. Gate
@@ -127,7 +132,7 @@ Also retained locally:
 **Stage 05 status:** In progress.  
 **Stage 06 — Animation:** Blocked until all required assets are available and approved.
 
-**Immediate dependencies:** Confirm the distant airplane visual and source/license-check music and sound effects. Animation remains blocked until the complete asset set passes review.
+**Immediate dependencies:** Prepare/check the final Shot 02 composite at storyboard scale, and source/license-check music and sound effects. Animation remains blocked until the complete asset set passes review.
 
 ---
 
