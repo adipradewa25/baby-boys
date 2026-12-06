@@ -2,12 +2,12 @@
 
 **Episode ID:** EP001  
 **Version:** 1.2  
-**Status:** IN PROGRESS — Stage 05  
+**Status:** APPROVED — Stage 05 (project owner)  
 **Storyboard:** Approved by project owner  
 **Environment concept:** Approved by project owner  
 **Toy airplane visual direction and four-view reference pack:** Approved by project owner  
 **Distant airplane visual concept and Shot 02 composite V1:** Approved by project owner  
-**Audio creative direction:** Approved by project owner; final file download and source/license evidence are production handoff tasks  
+**Audio creative direction:** Approved by project owner; downloaded audio files and source/license evidence remain final-mix handoff tasks  
 **Languages:** Shared visual assets for Indonesian and English versions
 
 ## 1. Preparation objective
