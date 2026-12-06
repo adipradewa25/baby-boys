@@ -15,7 +15,7 @@ if [[ -z "$PROJECT_ID" || "$PROJECT_ID" == "(unset)" ]]; then
   exit 1
 fi
 
-ACCESS_TOKEN="$(gcloud auth print-access-token)"
+ACCESS_TOKEN="$(gcloud auth application-default print-access-token)"
 if [[ -z "$ACCESS_TOKEN" ]]; then
   echo "ERROR: Could not obtain an access token. Authenticate in Cloud Shell first." >&2
   exit 1
@@ -24,7 +24,10 @@ fi
 echo "Using project: $PROJECT_ID"
 echo "Checking selected voices..."
 
-VOICES_JSON="$(curl -fsS -H "Authorization: Bearer $ACCESS_TOKEN" "$API/voices")"
+VOICES_JSON="$(curl -fsS \
+  -H "Authorization: Bearer $ACCESS_TOKEN" \
+  -H "x-goog-user-project: $PROJECT_ID" \
+  "$API/voices")"
 
 candidates=(Alnilam Achird Puck)
 locales=(id-ID en-US)
@@ -62,6 +65,7 @@ generate() {
   echo "Generating $voice -> $output"
   response="$(curl -fsS -X POST "$API/text:synthesize" \
     -H "Authorization: Bearer $ACCESS_TOKEN" \
+    -H "x-goog-user-project: $PROJECT_ID" \
     -H "Content-Type: application/json; charset=utf-8" \
     --data "$payload")"
 
