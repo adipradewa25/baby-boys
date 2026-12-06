@@ -2,7 +2,7 @@
 
 **Character ID:** CHAR-001  
 **Brand:** BABY BOYS  
-**Status:** Approved visual direction; first standalone turnaround concept generated
+**Status:** Everyday turnaround approved; remaining standalone assets in progress
 
 ## 1. Purpose
 
@@ -43,8 +43,8 @@ Use only when Sulaiman is pretending to be a pilot or imagining a dream flight. 
 
 | Asset | Required views/content | Status |
 |---|---|---|
-| Everyday turnaround | Front, 3/4 front, side, 3/4 back, back | Standalone concept generated; review pending |
-| Pilot outfit turnaround | Front, 3/4 front, side, 3/4 back, back | Pending |
+| Everyday turnaround | Front, 3/4 front, side, 3/4 back, back | Approved |
+| Pilot outfit turnaround | Front, 3/4 front, side, 3/4 back, back | Combined concept generated; standalone master pending |
 | Expression sheet | Happy, laughing, curious, surprised, excited, sad, worried, proud, confused, thoughtful | Combined concept generated; standalone sheet pending |
 | Pose sheet | Waving, running, jumping, sitting/reading, observing, pointing, pretend flying | Combined concept generated; standalone sheet pending |
 | Costume reference | Everyday outfit and pilot dress-up outfit | Combined concept generated; detail review pending |
@@ -53,16 +53,16 @@ Use only when Sulaiman is pretending to be a pilot or imagining a dream flight. 
 | Voice guide | Indonesian and English performance direction | Pending |
 | Prompt package | Master prompt, shot prompt pattern, negative constraints | Working draft in this document |
 
-## 5. Everyday turnaround review notes
+## 5. Approved everyday turnaround
 
-The standalone everyday turnaround concept contains five views:
+The standalone everyday turnaround has been reviewed and approved by the project owner. It contains five views:
 1. Front.
 2. Three-quarter front.
 3. Side.
 4. Three-quarter back.
 5. Back.
 
-The generated sheet preserves the approved everyday outfit: white shirt with red sleeves and airplane graphic, beige shorts, blue-and-white sneakers, and yellow-blue backpack. Review the proportions, backpack construction, shirt graphic, and hair silhouette before treating this as a locked production master.
+The generated sheet preserves the approved everyday outfit: white shirt with red sleeves and airplane graphic, beige shorts, blue-and-white sneakers, and yellow-blue backpack. The approved outfit is a white shirt with red sleeves and airplane graphic, beige shorts, blue-and-white sneakers, and yellow-blue backpack. Preserve the same hair silhouette, face, childlike proportions, and costume construction in future production references.
 
 ## 6. Continuity rules
 
@@ -104,6 +104,6 @@ The generated sheet preserves the approved everyday outfit: white shirt with red
 - Everyday outfit direction: approved.
 - Pilot dress-up outfit direction: approved.
 - Combined production concept sheet: generated.
-- Standalone everyday turnaround concept: generated; review pending.
+- Standalone everyday turnaround: approved.
 - Standalone pilot turnaround, expression sheet, and pose sheet: pending.
 - Voice identity: pending.
