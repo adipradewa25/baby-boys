@@ -2,8 +2,8 @@
 
 **Judul:** Aku Ingin Menjadi Pilot! / I Want to Be a Pilot!  
 **Episode ID:** EP001  
-**Versi:** 0.1  
-**Status:** DRAFT — menunggu persetujuan project owner  
+**Versi:** 1.0  
+**Status:** APPROVED — project owner  
 **Durasi target:** ±40 detik  
 **Format:** Vertical 9:16, 1080 × 1920 target, 30 FPS target  
 **Bahasa:** Satu storyboard visual untuk versi Indonesia dan English
@@ -132,11 +132,11 @@
 
 ## 7. Gate
 
-**Storyboard status:** Draft 0.1 — awaiting project-owner approval.  
-**Asset preparation:** Not started; blocked until storyboard approval.  
+**Storyboard status:** Approved by project owner — v1.0.  
+**Asset preparation:** In progress — Stage 05.  
 **Animation:** Not started.
 
-**Next step after approval:** Stage 05 — prepare and review the required character, environment, airplane, and sound assets.
+**Next step:** Complete asset preparation and obtain approval before Stage 06 — Animation and Scene Production.
 
 ---
 
