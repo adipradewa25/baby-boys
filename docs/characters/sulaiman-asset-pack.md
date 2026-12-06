@@ -50,7 +50,7 @@ Use only when Sulaiman is pretending to be a pilot or imagining a dream flight. 
 | Costume reference | Everyday outfit and pilot dress-up outfit | Combined concept generated; detail review pending |
 | Props reference | Yellow-blue backpack, toy airplane, pilot cap, picture book, toy binoculars | Combined concept generated; detail review pending |
 | Color/material reference | Hair, skin, eyes, clothing, shoes, accessories | Provisional; sample from approved master artwork |
-| Voice guide | Indonesian and English performance direction | Draft created; approval pending |
+| Voice guide | Indonesian and English performance direction | Identity approved; voice selection/sample pending |
 | Prompt package | Master prompt, shot prompt pattern, negative constraints | Working draft in this document |
 
 ## 5. Approved everyday turnaround
@@ -106,4 +106,4 @@ The generated sheet preserves the approved everyday outfit: white shirt with red
 - Combined production concept sheet: generated.
 - Standalone everyday turnaround: approved.
 - Standalone pilot turnaround concept: generated; final approval not yet explicitly recorded.\n- Standalone expression sheet: approved by project owner.\n- Standalone pose-and-gesture concept: approved by project owner.\n- Standalone expression sheet and pose sheet: pending.
-- Voice identity guide: draft created; voice actor/synthetic voice selection and sample approval pending.
+- Voice identity: natural child voice, balanced cheerful energy — approved. Voice actor/synthetic voice selection and sample approval pending.
