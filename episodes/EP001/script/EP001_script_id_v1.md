@@ -2,8 +2,8 @@
 
 **Judul:** Aku Ingin Menjadi Pilot!  
 **Episode ID:** EP001  
-**Versi:** 0.1  
-**Status:** DRAFT — menunggu persetujuan project owner  
+**Versi:** 1.0  
+**Status:** APPROVED — project owner  
 **Durasi target:** ±40 detik  
 **Voice:** Google Cloud TTS Chirp 3 HD — `id-ID-Chirp3-HD-Achird`
 
@@ -39,5 +39,5 @@ Sulaiman terdengar hangat, ceria, spontan, dan penuh rasa ingin tahu. Gunakan ka
 
 ## Gate
 
-**Status naskah:** Menunggu persetujuan project owner.  
-**Storyboard:** Belum dimulai; lanjut setelah kedua versi naskah disetujui.
+**Status naskah:** Approved by project owner — v1.0.  
+**Storyboard:** Draft 0.1 — awaiting project-owner approval.
