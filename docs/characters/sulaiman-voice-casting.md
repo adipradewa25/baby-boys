@@ -3,7 +3,7 @@
 **Character ID:** CHAR-001  
 **Brand:** BABY BOYS  
 **Version:** 1.0  
-**Status:** Casting brief prepared; voice source and sample approval pending
+**Status:** AI voice route and Google Cloud TTS Chirp 3 HD selected; candidate auditions and sample approval pending
 
 ## 1. Objective
 
@@ -18,9 +18,49 @@ The approved voice identity is:
 
 See [Sulaiman Voice Identity Guide](./sulaiman-voice-identity.md) for the full performance direction.
 
-## 2. Casting routes
+## 2. Selected production route
 
-Choose one production route before recording or generating final samples.
+**Selected route:** AI-generated voice  
+**Selected platform:** Google Cloud Text-to-Speech — Chirp 3: HD voices
+
+The platform is selected for auditioning, not yet approved as the final Sulaiman voice. The actual voice must pass Indonesian and English listening tests.
+
+Official references:
+- [Chirp 3: HD documentation](https://docs.cloud.google.com/text-to-speech/docs/chirp3-hd)
+- [Supported voices and languages](https://docs.cloud.google.com/text-to-speech/docs/list-voices-and-types)
+
+Google Cloud billing must be enabled for API use. Configure a budget alert and monitor usage before generating samples. A budget alert is a notification, not a hard spending cap.
+
+## 3. Candidate shortlist
+
+Audition the following male voice names in both locales. These are candidate voices, not claims that the voices inherently sound like preschool children.
+
+| Candidate | Indonesian voice | English voice |
+|---|---|---|
+| A — Alnilam | id-ID-Chirp3-HD-Alnilam | en-US-Chirp3-HD-Alnilam |
+| B — Achird | id-ID-Chirp3-HD-Achird | en-US-Chirp3-HD-Achird |
+| C — Puck | id-ID-Chirp3-HD-Puck | en-US-Chirp3-HD-Puck |
+
+Confirm availability in the current voice catalogue before synthesis; voice catalogues can change.
+
+## 4. Audition generation settings
+
+- Locale: `id-ID` for Indonesian and `en-US` for English.
+- Voice: use the exact candidate name from the shortlist.
+- Output: clean audio without music or sound effects.
+- Keep speaking rate and pitch neutral for the first comparison; avoid artificial pitch shifting.
+- Use identical script text for every candidate within each language.
+- Export and archive all six audition files with candidate and locale in the filename.
+
+Suggested filenames:
+- `sulaiman-a-alnilam-id-ID.wav`
+- `sulaiman-a-alnilam-en-US.wav`
+- `sulaiman-b-achird-id-ID.wav`
+- `sulaiman-b-achird-en-US.wav`
+- `sulaiman-c-puck-id-ID.wav`
+- `sulaiman-c-puck-en-US.wav`
+
+
 
 ### Route A — AI-generated voice
 
@@ -47,7 +87,7 @@ Evaluation requirements:
 - Agree on usage term, territory, platforms, compensation, and permitted synthetic processing if any.
 - Record Indonesian and English using the same performer if they can deliver both naturally; otherwise audition a matched pair and verify identity continuity.
 
-## 3. Audition scripts
+## 5. Audition scripts
 
 Use the same meaning and emotional progression in both languages. The English version should sound natural, not like a word-for-word translation.
 
@@ -59,7 +99,7 @@ Use the same meaning and emotional progression in both languages. The English ve
 
 > Hi! My name is Sulaiman. I love airplanes! Wow, look up there! Where do you think that airplane is going? Let's find out together!
 
-## 4. Sample recording requirements
+## 6. Sample recording requirements
 
 - Produce one clean sample in Indonesian and one in English.
 - Use the same natural child voice identity and balanced energy.
@@ -70,7 +110,7 @@ Use the same meaning and emotional progression in both languages. The English ve
 - Keep the two samples at comparable perceived loudness.
 - Include a short neutral line, a curious question, and an excited line to test emotional range.
 
-## 5. Evaluation scorecard
+## 7. Evaluation scorecard
 
 Score each candidate from 1 (weak) to 5 (excellent).
 
@@ -90,7 +130,7 @@ Additional checks:
 - Can the voice be reproduced reliably in future episodes?
 - Are commercial rights and usage permissions documented?
 
-## 6. Approval gates
+## 8. Approval gates
 
 1. Confirm AI-generated voice or human voice actor route.
 2. Select up to three candidate voices.
@@ -100,21 +140,21 @@ Additional checks:
 6. Approve and archive the final Indonesian and English samples.
 7. Use the approved samples and settings as the voice reference for future episodes.
 
-## 7. Rights and safety
+## 9. Rights and safety
 
 - Do not imitate a real child, celebrity, public figure, or identifiable person without explicit documented authorization.
 - For AI voices, verify the provider's current commercial license and terms before monetization.
 - For human performers, obtain written consent and clearly defined usage rights.
 - Do not present a synthetic voice as an actual recording of a child.
 
-## 8. Current approval status
+## 10. Current approval status
 
 | Item | Status |
 |---|---|
 | Voice identity direction | Approved |
 | Natural child voice | Approved |
 | Balanced cheerful energy | Approved |
-| Casting route (AI or human) | Pending |
+| Casting route | AI-generated voice selected |\n| TTS platform | Google Cloud TTS Chirp 3 HD selected |\n| Candidate voice selection | Pending |
 | Candidate voice selection | Pending |
 | Indonesian audition sample | Pending |
 | English audition sample | Pending |
