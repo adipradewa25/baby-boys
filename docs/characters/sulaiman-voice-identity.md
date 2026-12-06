@@ -2,8 +2,8 @@
 
 **Character ID:** CHAR-001  
 **Brand:** BABY BOYS  
-**Version:** 1.0 — Proposed direction  
-**Status:** Draft; awaiting project-owner approval
+**Version:** 1.0  
+**Status:** Voice identity direction approved; voice selection and sample approval pending
 
 ## 1. Purpose
 
@@ -12,13 +12,13 @@ This guide defines Sulaiman's recognizable voice identity for all BABY BOYS epis
 ## 2. Core voice identity
 
 - **Character:** Sulaiman, a cheerful preschool boy with a big dream of becoming a pilot.
-- **Voice presentation:** Young boy character voice, with an age impression around 4–5 years.
+- **Voice presentation:** Natural child voice, with an age impression around 4–5 years.
 - **Overall quality:** Warm, bright, gentle, friendly, and curious.
-- **Energy:** Playful and lively, but not constantly loud or hyperactive.
+- **Energy:** Balanced—cheerful and lively without being excessive, loud, or hyperactive.
 - **Authenticity:** Natural childlike delivery; avoid an exaggerated baby voice or an adult voice pushed into an unnaturally high pitch.
 - **Intelligibility:** Clear words and easy-to-follow phrasing for preschool listeners.
 
-The performer may be an adult voice actor or a suitable synthetic voice. The performance should communicate a believable, kind preschool character without claiming to be an actual child's recording.
+The selected direction is a natural child voice, not an exaggerated cartoon voice or a soft narrator voice. The performer may be an adult voice actor or a suitable synthetic voice. The performance should communicate a believable, kind preschool character without claiming to be an actual child's recording.
 
 ## 3. Personality through voice
 
