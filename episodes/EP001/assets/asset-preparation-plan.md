@@ -1,12 +1,13 @@
 # EP001 — Asset Preparation Plan
 
 **Episode ID:** EP001  
-**Version:** 0.9  
+**Version:** 1.0  
 **Status:** IN PROGRESS — Stage 05  
 **Storyboard:** Approved by project owner  
 **Environment concept:** Approved by project owner  
 **Toy airplane visual direction and four-view reference pack:** Approved by project owner  
 **Distant airplane visual concept:** Approved by project owner  
+**Shot 02 composite V1:** Approved by project owner  
 **Languages:** Shared visual assets for Indonesian and English versions
 
 ## 1. Preparation objective
@@ -30,10 +31,10 @@ Use the already approved Sulaiman references; do not redesign or regenerate his 
 | Asset ID | Asset | Usage | Requirements | Status |
 |---|---|---|---|---|
 | EP001-A001 | Sulaiman everyday character reference pack | All five shots | Approved turnaround, expression and pose references | Approved; low-resolution JPEG uploaded and verified in repository |
-| EP001-A002 | Home garden environment | Shots 01–05 | Warm, safe, simple backyard; vertical 9:16; no people or text; leave clear space for character placement | Concept approved by project owner; low-resolution JPEG uploaded and verified in repository |
-| EP001-A003 | Distant airplane visual | Shot 02 | Small generic passenger airplane silhouette, far away in open sky; no airline marks or readable text | Visual concept V2 approved; local Shot 02 composite V1 prepared from approved source images; owner review pending |
+| EP001-A002 | Home garden environment | Shots 01–05 | Warm, safe, simple backyard; vertical 9:16; no people or text; leave clear space for character placement | Approved concept; repository reference JPEG available |
+| EP001-A003 | Distant airplane visual | Shot 02 | Small generic passenger airplane silhouette, far away in open sky; no airline marks or readable text | Visual concept V2 and composite V1 approved by project owner; local files |
 | EP001-A004 | Toy airplane prop | Shots 04–05 | Friendly, simple preschool toy; consistent silhouette, colors and details | Approved: overall design and four isolated local view references |
-| EP001-A005 | Music and sound effects | All shots | Gentle, playful instrumental bed; distant airplane ambience; subtle toy-play whoosh | Mixkit candidates researched; owner audition and selection pending; no audio downloaded or licensed into production yet |
+| EP001-A005 | Music and sound effects | All shots | Gentle, playful instrumental bed; distant airplane ambience; subtle toy-play whoosh | Candidates researched; audition and final owner selection pending |
 | EP001-A006 | Subtitle layout reference | All shots | Large high-contrast captions, lower safe area, no obstruction of face or prop | To prepare during edit setup |
 
 ## 4. Repository reference images
@@ -65,15 +66,15 @@ The project owner approved the V2 visual concept for Shot 02. It shows a small g
 - `ep001-home-garden-concept-v1.jpg` — approved garden base plate.
 - `ep001-distant-airplane-concept-v2.png` — approved airplane scale/composition reference.
 
-**Local composite candidate:**
-- `ep001-shot02-garden-airplane-composite-v1.png` — 720 × 1280 PNG assembled by placing a small cutout of the distant aircraft from the approved V2 reference onto the approved garden base plate. The original garden plate remains intact. This is a draft compositing candidate; owner review is pending, particularly aircraft edge quality, scale and placement at phone-screen size.
+**Approved local composite:**
+- `ep001-shot02-garden-airplane-composite-v1.png` — 720 × 1280 PNG assembled by placing a small cutout of the distant aircraft from the approved V2 reference onto the approved garden base plate. The project owner approved this composite. The original garden plate remains intact. Store locally; do not commit the image to GitHub.
 
 **Compositing constraints:**
 - Preserve the owner's approved garden base plate, including its layout, house, vegetation and daylight.
 - Keep one generic passenger airplane very small and high in the open sky.
 - No airline marks, readable text, airport elements, cockpit imagery or dramatic action.
-- Final output should remain vertical 9:16.
-- Review against approved storyboard Shot 02 before acceptance.
+- Maintain vertical 9:16 composition.
+- Composite V1 is accepted as the Shot 02 visual reference for the current episode.
 
 ### EP001-A004 — Toy airplane
 
@@ -121,15 +122,15 @@ Additional multi-view toy airplane sheets are working references only; they are 
 - Avoid cockpit alerts, radio chatter, takeoff procedure sounds or anything suggesting that Sulaiman is operating an aircraft.
 - Music and effects must be original or properly licensed; record exact item title, creator, download date, source URL, license type and a copy/screenshot of the license at download time.
 
-**Shortlisted Mixkit candidates (researched, not downloaded or selected):**
+**Shortlisted Mixkit candidates (researched, not auditioned/downloaded/selected):**
 
 | Need | Candidate | Source |
 |---|---|---|
-| Background music | “Smile” — Michael Ramir C. (1:37), tagged Children / Folk Pop / Happy / Fun / Acoustic Guitar / Soft | https://mixkit.co/free-stock-music/folk-pop/ |
-| Alternative background music | “Playground Fun” — Ahjay Stelino; candidate to locate and audition | https://mixkit.co/free-stock-music/children/ |
+| Background music — first candidate | “Smile” — Michael Ramir C. (1:37); Children / Folk Pop / Happy / Fun / Acoustic Guitar / Soft | https://mixkit.co/free-stock-music/folk-pop/ |
+| Background music — alternative | “Feeling Happy” — Ahjay Stelino (2:28); Children / Pop / Happy / Carefree / Acoustic Guitar / Bass | https://mixkit.co/free-stock-music/children/ |
 | Distant airplane ambience | “Low airplane flying over” (0:10) | https://mixkit.co/free-sound-effects/airport/ |
 | Alternative airplane ambience | “Transport airplane flying rumble” (1:03) | https://mixkit.co/free-sound-effects/airport/ |
-| Toy-play transition | “Fast small sweep transition” (0:01) | https://mixkit.co/free-sound-effects/ |
+| Toy-play transition | “Fast small sweep transition” (0:01) | https://mixkit.co/free-sound-effects/transition/ |
 
 **License notes verified against Mixkit's official pages on 2026-12-06:**
 - Mixkit Stock Music Free License permits commercial and non-commercial projects and explicitly includes social media video posts and online marketing ads. It excludes CDs/DVDs, video games, and TV/radio broadcasts. Music items must not be claimed as original or registered with a rights-management service: https://mixkit.co/license/modal/musicFree/
@@ -142,7 +143,7 @@ Do not treat this shortlist as final audio selection. The project owner must aud
 
 - [x] Garden environment concept approved by project owner.
 - [x] Distant airplane visual concept V2 approved by project owner.
-- [ ] Shot 02 composite V1 reviewed and approved by project owner.
+- [x] Shot 02 composite V1 reviewed and approved by project owner.
 - [x] Toy airplane visual design approved by project owner.
 - [x] Four isolated toy airplane view references approved by project owner.
 - [x] Approved Sulaiman reference images are committed to the repository.
@@ -160,7 +161,7 @@ Do not treat this shortlist as final audio selection. The project owner must aud
 **Stage 05 status:** In progress.  
 **Stage 06 — Animation:** Blocked until all required assets are available and approved.
 
-**Immediate dependencies:** Obtain owner approval for Shot 02 composite V1; audition/select audio candidates and save license evidence. Animation remains blocked until the complete asset set passes review.
+**Immediate dependencies:** Audition/select the background music, airplane ambience and toy-play sound effect; save license evidence locally. Animation remains blocked until the complete asset set passes review.
 
 ---
 
