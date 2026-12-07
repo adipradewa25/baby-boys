@@ -1,5 +1,8 @@
 # BABY BOYS — Character Design Guidelines
 
+> **LEGACY MATERIAL — earlier character design baseline.** This guide describes the earlier Sulaiman-as-pilot, Billy, Lala, and Milo roster. It is preserved for historical reference and must not be used as the active v2 design specification. The current v2 cast and roles are defined in [Character Roster v2](./character-roster-v2.md). Do not transfer earlier identities, visual details, or approvals into v2 without an explicit project-owner decision.
+
+
 **Version:** 1.0  
 **Status:** Design requirements defined; final character artwork pending
 
