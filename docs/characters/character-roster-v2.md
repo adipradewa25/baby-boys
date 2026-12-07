@@ -1,7 +1,7 @@
 # BABY BOYS — Character Roster v2
 
 **Baseline:** 7 December 2026  
-**Status:** Four-character concept agreed; complete consistency validation pending
+**Status:** Four-character concept agreed; final visual-master validation and durable image storage pending
 
 ## 1. Core cast
 
@@ -19,7 +19,7 @@ The earlier working name **Bimo** has been replaced by **Sulaiman**. Use Sulaima
 - Sulaiman often initiates exploration, but should not dominate every story.
 - Bubu provides gentle, physical, character-based comedy without being mocked or humiliated.
 - Kiko contributes ideas and solutions while remaining a playful child character.
-- Dodo expresses emotion and joy through dance, movement, and musical reactions. His approved v1 visual direction features warm peach skin, large expressive brown eyes, voluminous curly brown hair, bright orange short overalls over a white short-sleeved shirt, and orange-and-white shoes. See [Dodo Visual Concept v1](./dodo-visual-concept-v1.md) and [Dodo Master Visual Prompt v1](./dodo-master-visual-prompt-v1.md). These traits define the approved visual direction; refined production sheets and cross-character validation remain pending.
+- Dodo expresses emotion and joy through dance, movement, and musical reactions.
 - Give each character understandable motivation and a moment to contribute.
 - Use only the characters needed for the episode; all four do not need to appear in every short.
 
@@ -33,37 +33,37 @@ For every recurring character, establish and preserve:
 - Stable materials, shading, and animation quality.
 - Character-specific expression and movement language.
 
-Do not invent precise costume, accessory, age, or facial details that have not been approved in reference artwork. Record those details after the visual master is accepted.
+Use **Character Design Part 1** as the consolidated character-design baseline. Do not invent or alter approved costume, accessory, proportion, face, or silhouette details. A text prompt alone does not guarantee consistency; use the exact approved reference image when available and inspect every output.
 
-## 4. Reference-sheet status
+## 4. Reference-sheet and approval status
 
-The latest project notes indicate:
-- Sulaiman reference sheet: created.
-- Bubu reference sheet: created.
-- Kiko reference sheet: created.
-- Dodo reference sheet: pending.
-- Cross-character consistency validation: pending.
+| Character | Approved direction / candidate | Remaining work |
+|---|---|---|
+| **Sulaiman** | Blue-explorer concept v2 and initial character-reference candidate approved | Clean reference technical/final asset approval; durable image storage; v2 consistency validation |
+| **Bubu** | Yellow visual concept v1 and initial character-reference candidate approved | Clean reference technical/final asset approval; locate or store durable source image; consistency validation |
+| **Kiko** | Green visual concept v1 approved | Clean reference technical/final asset approval; locate or store durable source image; consistency validation |
+| **Dodo** | Orange visual concept v1 and production-reference candidate v1 approved; cinematic dance-pose v2 direction approved | Clean cinematic dance-pose final asset approval and durable image storage; consistency validation |
 
-Generated references must be reviewed before they become canonical production masters. Keep source files and prompt/version information.
+**Important:** Generated previews that are not committed as binary files are not durable repository assets. No clean reference candidate becomes a canonical production master until its exact source file is accessible, reviewed, recorded in the Character Asset Register, and explicitly approved by the project owner.
+
+The [Character Asset Register v2](asset-register-v2.md) is the authoritative source for exact asset paths, versions, provenance, and approval state.
 
 ## 5. Character prompt template
 
-Use this structure when preparing prompts for a character, filling visual details only from approved reference material:
-
-- Character name and role.
-- Approved reference image(s).
-- Main color and stable identifying features.
-- Approved proportions, face, and materials.
+Use this structure when preparing prompts for a character:
+- Character name and story role.
+- Exact approved reference image(s), when available.
+- Approved main color and stable identifying features.
+- Approved proportions, face, costume, and materials.
 - Requested pose, expression, and action.
-- Scene and lighting.
-- Camera framing and composition.
+- Scene, lighting, camera framing, and composition.
 - Required continuity constraints.
-- Negative constraints: no redesign, no identity drift, no extra limbs/fingers, no malformed anatomy, no unintended text, no inconsistent colors or proportions.
+- Negative constraints: no redesign, identity drift, extra limbs/fingers, malformed anatomy, unintended text, or inconsistent colors/proportions.
 
-A text prompt does not guarantee consistency by itself. Use approved reference images and inspect outputs.
+Do not treat optional scene props as permanent character accessories.
 
 ## 6. Legacy character material
 
-The earlier repository roster listed Sulaiman as a pilot and Billy, Lala, and Milo as friends. That is a separate earlier concept. The v2 roster is Sulaiman, Bubu, Kiko, and Dodo. Do not mix names or visual traits across the two rosters without an explicit owner decision.
+The earlier repository concept listed Sulaiman as a pilot and used the names Billy, Lala, and Milo for friends. That is a separate legacy concept. The active v2 cast is Sulaiman, Bubu, Kiko, and Dodo. Do not mix names or visual traits across the two concepts without an explicit owner decision.
 
 The earlier pilot dream may be retained as a legacy story idea, but it is not automatically part of the new blue-explorer character identity.
