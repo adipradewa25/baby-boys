@@ -9,7 +9,8 @@ This log distinguishes current decisions from legacy concepts and pending produc
 | Area | Current decision | Status |
 |---|---|---|
 | Brand | BABY BOYS | Agreed |
-| Brand tagline | Little Pilot, Big Dreams! | Existing brand line; retain |
+| Brand tagline | Little Pilot, Big Dreams! | **Permanent brand tagline — confirmed by project owner** |
+| Tagline meaning | Umbrella promise about imagination, curiosity, and big dreams; not a requirement that every story be aviation-themed | Agreed |
 | Project identity | Independent original children's entertainment brand | Agreed |
 | Animation | AI-generated stylized 3D animation | Agreed |
 | Audience | Approximately 2–6 years | Agreed |
@@ -64,3 +65,8 @@ The old Sulaiman pilot identity and new Sulaiman blue explorer identity may refe
 - Recorded minimal dialogue with expressive animation, music, and sound effects.
 - Recorded BABY LAND and its four initial locations.
 - Set YouTube Shorts, 30–60 seconds, vertical 9:16, and bilingual Indonesian/English delivery as the current planning baseline.
+
+### 2026-12-07 — Permanent brand tagline confirmed
+- Confirmed “Little Pilot, Big Dreams!” as the permanent BABY BOYS brand tagline.
+- Clarified that the tagline represents the brand's broad promise of imagination, curiosity, and big dreams.
+- Confirmed that the tagline does not constrain every episode to aviation or override the current four-character creative direction.
