@@ -18,6 +18,7 @@ The active creative and production baseline is documented in:
 - [Dodo Clean Dance Pose v2 — QC Review](docs/characters/dodo-clean-cinematic-dance-pose-v2-review.md)
 - [Sulaiman Visual Concept v2](docs/characters/sulaiman-visual-concept-v2.md)
 - [Sulaiman Master Visual Prompt v2 — Draft](docs/characters/sulaiman-master-visual-prompt-v2.md)
+- [Sulaiman Character Reference Candidate v2](docs/characters/sulaiman-character-reference-candidate-v2.md)
 - [Short-form Episode Format v2](docs/production/shorts-format-v2.md)
 - [Production Workflow v2](docs/production/WORKFLOW-V2.md)
 - [Decision Log](docs/decisions/decision-log.md)
