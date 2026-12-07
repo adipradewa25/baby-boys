@@ -2,7 +2,7 @@
 
 **Character:** Sulaiman  
 **Role:** Blue explorer and group leader  
-**Status:** Prompt draft based on an unapproved visual proposal; do not use as a canonical production prompt until owner approval  
+**Status:** Draft production prompt based on the owner-approved blue-explorer concept and reference candidate; clean-reference validation and final production-master approval remain pending  
 **Reference concept:** [Sulaiman Visual Concept v2](./sulaiman-visual-concept-v2.md)
 
 ## Identity and visual direction
@@ -31,4 +31,4 @@ No pilot identity, no weapons, no military/tactical styling, no photorealism, no
 
 ## Approval gate
 
-This prompt documents a proposed direction only. The project owner must approve the Sulaiman visual concept before this prompt is treated as an approved production standard.
+The blue-explorer concept and initial reference candidate were approved by the project owner on 7 December 2026. This prompt may guide clean-reference review and controlled iterations, but it is not yet a canonical production prompt. Final approval requires technical validation and explicit owner approval of the exact clean reference asset.
