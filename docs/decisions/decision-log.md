@@ -33,9 +33,9 @@ This log distinguishes current decisions from legacy concepts and pending produc
 
 | Item | Status |
 |---|---|
-| Sulaiman reference sheet | Created (reported); source path/version and canonical approval not yet verified |
-| Bubu reference sheet | Created (reported); source path/version and canonical approval not yet verified |
-| Kiko reference sheet | Created (reported); source path/version and canonical approval not yet verified |
+| Sulaiman v2 reference sheet | Not yet verified. Three committed EP001 v1 reference images are legacy pilot-era assets, not v2 masters |
+| Bubu reference sheet | Reported created; exact source path/version and canonical approval not yet verified |
+| Kiko reference sheet | Reported created; exact source path/version and canonical approval not yet verified |
 | Dodo reference sheet | Pending |
 | Cross-character consistency validation | Pending |
 | BABY LAND location reference sheets | To be developed/approved |
@@ -73,10 +73,14 @@ The old Sulaiman pilot identity and new Sulaiman blue explorer identity may refe
 
 ### 2026-12-07 — Character asset register established
 - Created `docs/characters/asset-register-v2.md` as the tracking index for v2 character visual assets.
-- Recorded Sulaiman, Bubu, and Kiko reference sheets as reported created, while leaving their exact source paths, versions, owner approvals, and validation unverified/pending.
+- Located three committed Sulaiman v1 image references in EP001 and classified them as legacy pilot-era assets, not v2 masters. Bubu and Kiko references remain reported created but their source paths and versions are unverified.
 - Recorded Dodo reference creation and cross-character consistency validation as pending.
 - Established the approval gate: no asset is canonical until the exact version is accessible, reviewed, and explicitly approved by the project owner.
 
 ### 2026-12-07 — Earlier Sulaiman materials labeled as legacy
 - Added a visible legacy notice to the earlier Sulaiman profile, master prompt, asset pack, voice casting, and voice identity documents.
 - Preserved all original content and files; the notices clarify that these materials are not the active v2 blue-explorer specification unless explicitly reconciled.
+
+### 2026-12-07 — Legacy Sulaiman image inventory verified
+- Located the everyday turnaround, expression sheet, and pose/gesture sheet under `episodes/EP001/assets/image/`.
+- Confirmed through the EP001 asset-preparation plan that these are references for the earlier pilot-centered concept. They are preserved and explicitly excluded from the v2 blue-explorer master set.
