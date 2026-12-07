@@ -11,7 +11,7 @@ The active creative and production baseline is documented in:
 - [Project Concept v2](docs/brand/project-concept-v2.md)
 - [Character Roster v2](docs/characters/character-roster-v2.md)
 - [Character Asset Register v2](docs/characters/asset-register-v2.md)
-- [BABY BOYS — Character Design Jilid 1](docs/characters/character-design-jilid-1.md)\n- [Dodo Visual Concept v1](docs/characters/dodo-visual-concept-v1.md)\n- [Dodo Master Visual Prompt v1](docs/characters/dodo-master-visual-prompt-v1.md)
+- [BABY BOYS — Character Design Part 1](docs/characters/character-design-part-1.md)\n- [Dodo Visual Concept v1](docs/characters/dodo-visual-concept-v1.md)\n- [Dodo Master Visual Prompt v1](docs/characters/dodo-master-visual-prompt-v1.md)
 - [Dodo Production Reference Candidate v1](docs/characters/dodo-production-reference-candidate-v1.md)
 - [Dodo Dance Pose Candidate v1 — superseded direction](docs/characters/dodo-dance-pose-candidate-v1.md)
 - [Dodo Cinematic Dance Pose v2](docs/characters/dodo-cinematic-dance-pose-v2.md)
