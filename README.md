@@ -10,7 +10,7 @@ The active creative and production baseline is documented in:
 
 - [Project Concept v2](docs/brand/project-concept-v2.md)
 - [Character Roster v2](docs/characters/character-roster-v2.md)
-- [Character Asset Register v2](docs/characters/asset-register-v2.md)
+- [Character Asset Register v2](docs/characters/asset-register-v2.md)\n- [Dodo Visual Concept v1](docs/characters/dodo-visual-concept-v1.md)\n- [Dodo Master Visual Prompt v1](docs/characters/dodo-master-visual-prompt-v1.md)
 - [Short-form Episode Format v2](docs/production/shorts-format-v2.md)
 - [Production Workflow v2](docs/production/WORKFLOW-V2.md)
 - [Decision Log](docs/decisions/decision-log.md)
