@@ -65,9 +65,9 @@ The roster distinguishes created reference sheets from final canonical approval,
 
 **Risk:** The team may confuse “generated/created” with “approved production master.”
 
-**Recommendation:** Create a character asset register recording file path, version, reference source, approval state, and validation status for each character. Only mark an asset canonical after review.
+**Action taken:** Created `docs/characters/asset-register-v2.md` and linked it from the README. The register records the known character reference status, verified documentation paths, required metadata, approval gate, and cross-character validation checklist. It deliberately does not invent image paths or claim approvals: the Sulaiman, Bubu, and Kiko reference sheets are reported as created, but their exact source files/versions are not yet located in the repository inventory; Dodo remains pending.
 
-**Status:** Open.
+**Status:** Resolved as a documentation/control gap. Asset inventory, Dodo creation, owner approvals, and visual validation remain open production tasks.
 
 ## 4. Document quality assessment
 
@@ -83,9 +83,14 @@ The roster distinguishes created reference sheets from final canonical approval,
 ## 5. Recommended next steps
 
 1. Mark old pilot-era character profiles, prompts, and episode plans as legacy without deleting them.
-2. Create a canonical character asset register; complete Dodo's reference sheet and cross-character validation.
+2. Populate the new character asset register with exact source files, versions, and reference provenance; complete Dodo's reference sheet and cross-character validation.
 3. After the character and asset documentation gates, prepare the first v2 episode brief and production package.
 
 ## 6. Review boundary
 
 This review records findings and their status. It does not approve generated artwork, delete legacy files, create a pull request, or merge the branch into `main`.
+
+
+## 7. Follow-up after register creation
+
+The register is a control document, not evidence that the artwork is complete. No visual asset is currently marked as a canonical approved production master. The next asset task is to locate/commit the Sulaiman, Bubu, and Kiko reference source files, record their exact versions and prompt provenance, then create Dodo's reference set and run the cross-character review.
