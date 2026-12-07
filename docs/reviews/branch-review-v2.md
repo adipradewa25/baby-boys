@@ -100,3 +100,8 @@ The register is a control document, not evidence that the artwork is complete. N
 ## 8. Asset inventory follow-up
 
 A repository tree inspection located three Sulaiman JPEG reference files under `episodes/EP001/assets/image/`: the everyday turnaround, expression sheet, and pose/gesture sheet. The EP001 asset-preparation plan identifies these as approved references for the earlier pilot-era Sulaiman. They are therefore recorded in the v2 asset register as legacy-only, not as approved references for the v2 blue explorer. The reported Bubu and Kiko references were not found in the repository tree inspected. An initial Dodo visual proposal has been generated and documented at `docs/characters/dodo-visual-concept-v1.md`; it remains pending owner review and is not canonical. No v2 character visual master has been approved by this review.
+
+
+## 9. Dodo v1 owner decision
+
+The project owner approved the Dodo v1 visual direction on 7 December 2026 with no requested changes. The approved direction and approval scope are recorded in `docs/characters/dodo-visual-concept-v1.md`; a reusable prompt is recorded in `docs/characters/dodo-master-visual-prompt-v1.md`. The README, v2 roster, asset register, and Decision Log have been updated. This approval does not yet certify a final animation-ready master sheet: the generated image still needs durable asset storage, refined turnaround/expression/dance-pose references, and cross-character validation.
