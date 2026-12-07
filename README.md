@@ -4,21 +4,30 @@
 
 BABY BOYS is an original, AI-assisted 3D animated preschool entertainment brand featuring four baby characters exploring friendship, comedy, adventure, and simple learning.
 
-## Current creative direction
+## Active v2 direction
 
-The latest concept baseline is documented in:
+The active creative and production baseline is documented in:
 
 - [Project Concept v2](docs/brand/project-concept-v2.md)
 - [Character Roster v2](docs/characters/character-roster-v2.md)
 - [Short-form Episode Format v2](docs/production/shorts-format-v2.md)
+- [Production Workflow v2](docs/production/WORKFLOW-V2.md)
 - [Decision Log](docs/decisions/decision-log.md)
-- [Existing production workflow](WORKFLOW.md)
+- [Branch Review](docs/reviews/branch-review-v2.md)
 
-The v2 documents capture the creative decisions agreed on 7 December 2026. Where older documents conflict, consult the decision log and treat v2 as the newer direction pending a deliberate reconciliation pass.
+**Permanent brand tagline:** Little Pilot, Big Dreams!
+
+The tagline represents the brand's broad promise of imagination, curiosity, and big dreams. It does not require every episode to be about aviation.
+
+## Legacy material
+
+The root-level [WORKFLOW.md](WORKFLOW.md) documents the earlier pilot-centered concept. It is preserved for historical reference and is not the active workflow for new v2 episodes.
+
+Where older material conflicts with the v2 concept, follow the v2 documents and the Decision Log. Do not delete or silently overwrite legacy assets.
 
 ## Repository status
 
-This branch records and organizes the latest concept. It does not claim that all character reference sheets, visual assets, episodes, or production systems are complete.
+This branch records and organizes the current concept and production standards. It does not claim that all character reference sheets, visual assets, episodes, or production systems are complete.
 
 ## Brand
 
