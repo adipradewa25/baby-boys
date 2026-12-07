@@ -22,6 +22,7 @@ The active creative and production baseline is documented in:
 - [Sulaiman Clean Character Reference v2](docs/characters/sulaiman-clean-character-reference-v2.md)
 - [Bubu Visual Concept v1](docs/characters/bubu-visual-concept-v1.md)
 - [Bubu Master Visual Prompt v1 — Draft](docs/characters/bubu-master-visual-prompt-v1.md)
+- [Bubu Character Reference Candidate v1](docs/characters/bubu-character-reference-candidate-v1.md)
 - [Short-form Episode Format v2](docs/production/shorts-format-v2.md)
 - [Production Workflow v2](docs/production/WORKFLOW-V2.md)
 - [Decision Log](docs/decisions/decision-log.md)
