@@ -19,7 +19,7 @@ The earlier working name **Bimo** has been replaced by **Sulaiman**. Use Sulaima
 - Sulaiman often initiates exploration, but should not dominate every story.
 - Bubu provides gentle, physical, character-based comedy without being mocked or humiliated.
 - Kiko contributes ideas and solutions while remaining a playful child character.
-- Dodo expresses emotion and joy through dance, movement, and musical reactions.
+- Dodo expresses emotion and joy through dance, movement, and musical reactions. His approved v1 visual direction features warm peach skin, large expressive brown eyes, voluminous curly brown hair, bright orange short overalls over a white short-sleeved shirt, and orange-and-white shoes. See [Dodo Visual Concept v1](./dodo-visual-concept-v1.md) and [Dodo Master Visual Prompt v1](./dodo-master-visual-prompt-v1.md). These traits define the approved visual direction; refined production sheets and cross-character validation remain pending.
 - Give each character understandable motivation and a moment to contribute.
 - Use only the characters needed for the episode; all four do not need to appear in every short.
 
