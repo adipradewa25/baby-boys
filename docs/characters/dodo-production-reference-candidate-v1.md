@@ -2,7 +2,7 @@
 
 **Character:** Dodo  
 **Based on:** Owner-approved Dodo Visual Concept v1  
-**Status:** Generated candidate; technical review and owner approval pending  
+**Status:** Approved by project owner as the Dodo v1 production-reference direction; durable image storage and final technical packaging pending  
 **Generated:** 7 December 2026  
 **Intended asset path:** `docs/characters/assets/dodo/dodo-production-reference-candidate-v1.png`
 
@@ -38,11 +38,11 @@ The generated sheet contains:
 
 ## 5. Approval checklist
 
-- [ ] Owner confirms this sheet matches the approved Dodo v1 identity.
-- [ ] Face and hair silhouette remain consistent across all views.
-- [ ] Overall proportions and costume construction are consistent.
-- [ ] Side and back views are sufficiently accurate for downstream generation.
-- [ ] Expressions remain friendly and age-appropriate.
+- [x] Owner confirms this sheet matches the approved Dodo v1 identity.
+- [x] Face and hair silhouette remain sufficiently consistent across all views for the approved reference direction.
+- [x] Overall proportions and costume construction are consistent enough to proceed with the dance-pose reference.
+- [x] Side and back views are accepted as working reference views; inspect details during final packaging.
+- [x] Expressions are accepted as friendly and age-appropriate; keep focused expression playful in future use.
 - [ ] Any defects are corrected in a new version, not by overwriting the approved v1 concept.
 - [ ] Final image is stored in the repository at the intended asset path with provenance.
 
@@ -52,4 +52,13 @@ The generated candidate preview is available in the current ChatGPT conversation
 
 ## 7. Next step
 
-Project owner reviews this candidate. After approval or requested revisions, prepare a separate dance-pose sheet and complete cross-character visual consistency review.
+**Owner decision (7 December 2026): APPROVED**, with no requested changes. Proceeded to a separate dance-pose reference candidate. Durable image storage and final technical packaging remain pending.
+
+
+## 8. Owner approval record
+
+- Decision: **Approved**.
+- Date: 7 December 2026.
+- Scope: Dodo production turnaround/expression candidate v1 as the working production-reference direction.
+- Requested changes: None.
+- Remaining: durable binary storage, technical final packaging, dance-pose sheet review, and cross-character validation.
