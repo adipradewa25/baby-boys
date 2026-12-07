@@ -2,7 +2,7 @@
 
 **Character:** Bubu  
 **Based on:** Owner-approved Bubu Visual Concept v1  
-**Status:** Generated candidate; technical review and owner approval pending  
+**Status:** Initial turnaround/expression/action reference candidate approved by project owner; clean reference candidate generated, final asset approval pending  
 **Generated:** 7 December 2026  
 **Intended asset path:** `docs/characters/assets/bubu/bubu-character-reference-v1.png`
 
@@ -38,8 +38,8 @@ The candidate follows the approved concept:
 
 ## 5. Owner review checklist
 
-- [ ] Owner approves face, hair, proportions, and overall identity.
-- [ ] Owner approves or revises cap, hoodie, smile motif, headphones, backpack, and footwear.
+- [x] Owner approves face, hair, proportions, and overall identity.
+- [x] Owner approves cap, hoodie, smile motif, headphones, backpack, and footwear as represented in this candidate.
 - [ ] Turnaround views are sufficiently consistent.
 - [ ] Expressions are funny, warm, and age-appropriate.
 - [ ] Action poses express harmless comedy, not unsafe behavior.
@@ -52,4 +52,13 @@ The generated preview is available in the current ChatGPT conversation. It has n
 
 ## 7. Next gate
 
-Owner review. After approval, create a clean reference without generated branding/captions, complete crop-level technical inspection, and store the final source image.
+**Owner decision (7 December 2026): APPROVED**, with no requested changes. A clean reference candidate without generated title/captions has now been generated. Complete technical inspection and obtain final asset approval before treating it as canonical.
+
+
+## 8. Owner approval record
+
+- Decision: **Approved**.
+- Date: 7 December 2026.
+- Scope: Bubu turnaround, expression, and action/comedy reference candidate v1.
+- Requested changes: None.
+- Remaining: technical review of clean reference, durable binary storage, and cross-character validation.
