@@ -2,7 +2,7 @@
 
 **Character:** Bubu  
 **Role:** Funny friend / yellow  
-**Status:** AI-generated proposal; project-owner review pending  
+**Status:** Visual concept v1 approved by project owner on 7 December 2026; production reference candidate generated, final master pending  
 **Version:** v1 concept proposal  
 **Scope:** New visual proposal based on the established character role. No prior Bubu reference image was located in the reviewed repository tree.
 
@@ -43,7 +43,7 @@ Avoid making Bubu foolish, mean, disruptive, or constantly noisy. His humor shou
 
 ## 5. Review checklist
 
-- [ ] Owner approves the overall Bubu visual direction.
+- [x] Owner approves the overall Bubu visual direction.
 - [ ] Owner approves or revises cap, hoodie, headphones, backpack, motifs, shorts, and shoes.
 - [ ] Face, hair, proportions, and expression language fit the BABY BOYS cast.
 - [ ] The design is clearly distinct from the other three characters.
@@ -52,4 +52,13 @@ Avoid making Bubu foolish, mean, disruptive, or constantly noisy. His humor shou
 
 ## 6. Approval gate
 
-Do not call this proposal canonical or use it as a production master until the project owner explicitly approves it. The concept preview is available in the current conversation and has not yet been committed as a binary repository asset.
+**Owner decision (7 December 2026): APPROVED.** The project owner approved the Bubu v1 visual direction. A turnaround, expression, and action/comedy reference candidate has been generated; it still requires technical review and separate approval before becoming the canonical production master. The concept preview has not yet been committed as a binary repository asset.
+
+
+## 7. Owner approval record
+
+- Decision: **Approved**.
+- Date: 7 December 2026.
+- Scope: Bubu v1 visual direction and proposed design elements described above.
+- Requested changes: None.
+- Remaining: inspect and approve the production reference candidate, store the binary asset, and validate distinction against Sulaiman, Kiko, and Dodo.
