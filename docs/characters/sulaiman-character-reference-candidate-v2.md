@@ -2,7 +2,7 @@
 
 **Character:** Sulaiman  
 **Based on:** Owner-approved Sulaiman Visual Concept v2  
-**Status:** Generated candidate; technical review and owner approval pending  
+**Status:** Initial reference candidate approved by project owner; clean reference candidate generated, final technical review and asset approval pending  
 **Generated:** 7 December 2026  
 **Intended asset path:** `docs/characters/assets/sulaiman/sulaiman-character-reference-v2.png`
 
@@ -40,8 +40,8 @@ The candidate follows the approved concept direction:
 
 ## 5. Owner review checklist
 
-- [ ] Owner approves face, hair, proportions, and overall identity.
-- [ ] Owner approves hat, vest, backpack, rolled mat, compass, and footwear.
+- [x] Owner approves face, hair, proportions, and overall identity.
+- [x] Owner approves hat, vest, backpack, rolled mat, compass, and footwear.
 - [ ] Turnaround views are sufficiently consistent.
 - [ ] Expressions are friendly and readable for preschool audiences.
 - [ ] Action poses match Sulaiman's curious, brave, helpful-leader personality.
@@ -54,4 +54,13 @@ The generated preview is available in the current ChatGPT conversation. It has n
 
 ## 7. Next gate
 
-Owner review. After approval, create a clean production sheet without generated brand typography/captions, perform crop-level technical checks, and store the final source image.
+**Owner decision (7 December 2026): APPROVED** for the generated reference candidate and its visual direction. A clean reference candidate without generated brand typography/captions has now been generated. Complete technical inspection and obtain final asset approval before treating it as canonical.
+
+
+## 8. Owner approval record
+
+- Decision: **Approved**.
+- Date: 7 December 2026.
+- Scope: Sulaiman v2 character reference candidate and represented visual identity.
+- Requested changes: None.
+- Remaining: technical review of clean reference, durable binary storage, and cross-character consistency validation.
