@@ -34,11 +34,11 @@ These repository files were verified in the v2 branch. They are documentation/pr
 |---|---|---|---|
 | All v2 characters | `docs/characters/character-roster-v2.md` | Current cast and role baseline | Active |
 | All v2 characters | `docs/characters/character-design-guidelines.md` | Design consistency guidance | Active |
-| Earlier Sulaiman iteration | `docs/characters/sulaiman.md` | Earlier pilot-era character profile | Legacy review required |
-| Earlier Sulaiman iteration | `docs/characters/sulaiman-master-prompt.md` | Earlier character prompt | Legacy review required |
-| Earlier Sulaiman iteration | `docs/characters/sulaiman-asset-pack.md` | Earlier asset-pack documentation | Legacy review required |
-| Earlier Sulaiman iteration | `docs/characters/sulaiman-voice-casting.md` | Earlier voice casting notes | Legacy review required |
-| Earlier Sulaiman iteration | `docs/characters/sulaiman-voice-identity.md` | Earlier voice identity notes | Legacy review required |
+| Earlier Sulaiman iteration | `docs/characters/sulaiman.md` | Earlier pilot-era character profile | Legacy notice added |
+| Earlier Sulaiman iteration | `docs/characters/sulaiman-master-prompt.md` | Earlier character prompt | Legacy notice added |
+| Earlier Sulaiman iteration | `docs/characters/sulaiman-asset-pack.md` | Earlier asset-pack documentation | Legacy notice added |
+| Earlier Sulaiman iteration | `docs/characters/sulaiman-voice-casting.md` | Earlier voice casting notes | Legacy notice added |
+| Earlier Sulaiman iteration | `docs/characters/sulaiman-voice-identity.md` | Earlier voice identity notes | Legacy notice added |
 
 The earlier Sulaiman documents must not be treated as approved references for the v2 blue-explorer character until explicitly reconciled. Preserve their history.
 
@@ -88,4 +88,4 @@ If any requirement is missing, keep the asset status as Draft, In Review, or Pen
 
 | Date | Change |
 |---|---|
-| 2026-12-07 | Initial v2 register created. Existing reference-sheet creation status recorded cautiously; source paths, versions, owner approvals, and cross-character validation remain unverified/pending. |
+| 2026-12-07 | Initial v2 register created. Existing reference-sheet creation status recorded cautiously; source paths, versions, owner approvals, and cross-character validation remain unverified/pending. |\n| 2026-12-07 | Added explicit legacy labels to the earlier Sulaiman profile, master prompt, asset pack, and voice documents. |
