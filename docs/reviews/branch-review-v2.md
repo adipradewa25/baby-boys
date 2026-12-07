@@ -93,10 +93,10 @@ This review records findings and their status. It does not approve generated art
 
 ## 7. Follow-up after register creation
 
-The register is a control document, not evidence that the artwork is complete. No visual asset is currently marked as a canonical approved production master. The next asset task is to locate/commit the Sulaiman, Bubu, and Kiko reference source files, record their exact versions and prompt provenance, then create Dodo's reference set and run the cross-character review.
+The register is a control document, not evidence that the artwork is complete. No visual asset is currently marked as a canonical approved production master. The three Sulaiman v1 image files have now been located and recorded as legacy-only. The next asset tasks are to locate the reported Bubu and Kiko source files, review the proposed Dodo concept, develop a new v2 Sulaiman explorer reference set, and run cross-character validation.
 
 
 
 ## 8. Asset inventory follow-up
 
-A repository tree inspection located three Sulaiman JPEG reference files under `episodes/EP001/assets/image/`: the everyday turnaround, expression sheet, and pose/gesture sheet. The EP001 asset-preparation plan identifies these as approved references for the earlier pilot-era Sulaiman. They are therefore recorded in the v2 asset register as legacy-only, not as approved references for the v2 blue explorer. The reported Bubu and Kiko references were not found in the repository tree inspected. No v2 character visual master has been approved by this review.
+A repository tree inspection located three Sulaiman JPEG reference files under `episodes/EP001/assets/image/`: the everyday turnaround, expression sheet, and pose/gesture sheet. The EP001 asset-preparation plan identifies these as approved references for the earlier pilot-era Sulaiman. They are therefore recorded in the v2 asset register as legacy-only, not as approved references for the v2 blue explorer. The reported Bubu and Kiko references were not found in the repository tree inspected. An initial Dodo visual proposal has been generated and documented at `docs/characters/dodo-visual-concept-v1.md`; it remains pending owner review and is not canonical. No v2 character visual master has been approved by this review.
