@@ -76,3 +76,7 @@ The old Sulaiman pilot identity and new Sulaiman blue explorer identity may refe
 - Recorded Sulaiman, Bubu, and Kiko reference sheets as reported created, while leaving their exact source paths, versions, owner approvals, and validation unverified/pending.
 - Recorded Dodo reference creation and cross-character consistency validation as pending.
 - Established the approval gate: no asset is canonical until the exact version is accessible, reviewed, and explicitly approved by the project owner.
+
+### 2026-12-07 — Earlier Sulaiman materials labeled as legacy
+- Added a visible legacy notice to the earlier Sulaiman profile, master prompt, asset pack, voice casting, and voice identity documents.
+- Preserved all original content and files; the notices clarify that these materials are not the active v2 blue-explorer specification unless explicitly reconciled.
