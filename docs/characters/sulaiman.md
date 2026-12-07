@@ -1,5 +1,8 @@
 # Sulaiman — Character Profile
 
+> **LEGACY MATERIAL — earlier Sulaiman iteration.** This document belongs to the earlier pilot-centered BABY BOYS concept (including its original pilot dream, visual identity, and/or voice direction). It is preserved for historical reference and must not be treated as the active v2 character specification. The current v2 Sulaiman is the blue explorer defined in [Character Roster v2](./character-roster-v2.md). Do not carry over this document's appearance, costume, story premise, age assumptions, or production settings without an explicit project-owner reconciliation decision.
+
+
 **Character ID:** CHAR-001  
 **Role:** Main character  
 **Series identity:** The Little Dream Pilot  
