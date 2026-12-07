@@ -2,7 +2,7 @@
 
 **Character:** Sulaiman  
 **Role:** Blue explorer and group leader  
-**Status:** AI-generated proposal; project-owner review pending  
+**Status:** Visual concept v2 approved by project owner on 7 December 2026; production reference candidate generated, final master pending  
 **Version:** v2 concept proposal  
 **Scope:** New blue-explorer identity. This is separate from the earlier pilot-era Sulaiman.
 
@@ -42,7 +42,7 @@ Avoid making Sulaiman look like a pilot. The earlier pilot-era costume and asset
 
 ## 5. Review checklist
 
-- [ ] Owner approves the overall explorer direction.
+- [x] Owner approves the overall explorer direction.
 - [ ] Owner approves or revises the hat, vest, backpack, compass, and footwear.
 - [ ] Face, hair, and proportions are suitable for the BABY BOYS cast.
 - [ ] Design is clearly distinct from the legacy pilot-era Sulaiman.
@@ -51,4 +51,13 @@ Avoid making Sulaiman look like a pilot. The earlier pilot-era costume and asset
 
 ## 6. Approval gate
 
-Do not call this proposal canonical or use it as a production master until the project owner explicitly approves it. Keep the legacy Sulaiman files unchanged.
+**Owner decision (7 December 2026): APPROVED.** The project owner approved the blue-explorer direction. A character reference candidate has been generated; it still requires technical review and separate approval before becoming the canonical production master. Keep the legacy Sulaiman files unchanged.
+
+
+## 7. Owner approval record
+
+- Decision: **Approved**.
+- Date: 7 December 2026.
+- Scope: Blue-explorer visual direction and proposed design elements described above.
+- Requested changes: None.
+- Remaining: inspect and approve the production reference candidate, store the binary asset, and validate visual distinction against the other three characters.
