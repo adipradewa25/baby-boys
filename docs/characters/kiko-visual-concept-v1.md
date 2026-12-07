@@ -2,7 +2,7 @@
 
 **Character:** Kiko  
 **Role:** Genius / problem-solver / green  
-**Status:** AI-generated proposal; project-owner review pending  
+**Status:** Green visual concept v1 approved by project owner on 7 December 2026; clean reference candidate generated, final asset approval pending  
 **Version:** v1 concept proposal  
 **Scope:** New visual proposal based on the established character role. Earlier Kiko reference images were reported but their source files were not located in the reviewed repository tree.
 
@@ -44,7 +44,7 @@ Avoid portraying Kiko as arrogant, socially detached, overly academic, or depend
 
 ## 5. Review checklist
 
-- [ ] Owner approves the overall Kiko visual direction.
+- [x] Owner approves the overall Kiko visual direction.
 - [ ] Owner approves or revises glasses, hair, jacket, backpack, gear motif, wrist gadget, and footwear.
 - [ ] Face, proportions, and expression language fit the BABY BOYS cast.
 - [ ] The design is clearly distinct from Sulaiman, Bubu, and Dodo.
@@ -53,4 +53,13 @@ Avoid portraying Kiko as arrogant, socially detached, overly academic, or depend
 
 ## 6. Approval gate
 
-Do not call this proposal canonical or use it as a production master until the project owner explicitly approves it. The concept preview is available in the current conversation and has not yet been committed as a binary repository asset.
+**Owner decision (7 December 2026): APPROVED.** The project owner approved the green Kiko visual direction. A clean character-reference candidate has been generated; technical review and separate approval are still required before it becomes the canonical production master. The generated image has not yet been committed as a binary repository asset.
+
+
+## 7. Owner approval record
+
+- Decision: **Approved**.
+- Date: 7 December 2026.
+- Scope: Green-led Kiko v1 visual direction and the represented glasses, hair, outfit, backpack, and gear motif.
+- Requested changes: None stated.
+- Remaining: review the clean reference candidate, verify optional accessories/props, store the binary asset, and validate distinction from the other characters.
