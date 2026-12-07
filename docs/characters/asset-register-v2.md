@@ -20,9 +20,9 @@ A created reference is **not automatically canonical**. Do not use an unverified
 | Sulaiman | Explorer / blue | v2 reference sheet not verified. Three earlier pilot-era reference files are present (see §3); they are legacy-only and not approved for v2 reuse | Legacy files: `episodes/EP001/assets/image/sulaiman-everyday-turnaround-v1.jpg`; `episodes/EP001/assets/image/sulaiman-expression-sheet-v1.jpg`; `episodes/EP001/assets/image/sulaiman-pose-gesture-sheet-v1.jpg` | Legacy files: v1; v2 master: not created/located | No v2 approval recorded | Pending for v2 |
 | Bubu | Funny friend / yellow | Created (reported in project notes); source image not located in the repository tree reviewed | Not verified — exact local/external source path required | Not recorded | Pending owner approval | Pending |
 | Kiko | Problem-solver / green | Created (reported in project notes); source image not located in the repository tree reviewed | Not verified — exact local/external source path required | Not recorded | Pending owner approval | Pending |
-| Dodo | Dancer / orange | Initial AI visual concept generated; awaiting owner review; not canonical | Concept brief: `docs/characters/dodo-visual-concept-v1.md`; generated preview remains in this conversation and is not yet committed as an image asset | Concept v1 proposal | Pending owner approval | Pending |
+| Dodo | Dancer / orange | v1 visual direction approved by project owner; final production reference set pending | Approved concept brief: `docs/characters/dodo-visual-concept-v1.md`; master prompt: `docs/characters/dodo-master-visual-prompt-v1.md`; concept image still needs durable storage | v1 approved direction; production sheets pending | Direction approved 2026-12-07; final master pending | Cross-character validation pending |
 
-**Canonical v2 production masters:** none recorded yet. Dodo now has an initial visual proposal, but it has not been approved. The three committed Sulaiman images belong to the earlier pilot-era EP001 package and must not be treated as v2 blue-explorer masters.
+**Canonical v2 production masters:** none recorded yet. Dodo's v1 visual direction is approved, but its image source is not yet stored durably and the refined production reference set is pending. The three committed Sulaiman images belong to the earlier pilot-era EP001 package and must not be treated as v2 blue-explorer masters.
 
 The role and color descriptions above follow [Character Roster v2](character-roster-v2.md). Do not infer costume, accessories, precise proportions, facial details, or other visual attributes from role/color alone.
 
@@ -91,7 +91,7 @@ If any requirement is missing, keep the asset status as Draft, In Review, or Pen
 - [ ] Sulaiman: approved reference set and identity consistency
 - [ ] Bubu: approved reference set and identity consistency
 - [ ] Kiko: approved reference set and identity consistency
-- [ ] Dodo: initial concept approved, then reference set finalized and approved
+- [x] Dodo: initial visual direction approved by project owner\n- [ ] Dodo: refined turnaround, expression, and dance-pose reference set finalized and approved
 - [ ] All four characters: shared rendering/material/lighting quality is coherent
 - [ ] All four characters: silhouettes, face designs, proportions, and color identities remain distinguishable
 - [ ] Group compositions: relative scale and visual hierarchy are consistent
@@ -101,4 +101,4 @@ If any requirement is missing, keep the asset status as Draft, In Review, or Pen
 
 | Date | Change |
 |---|---|
-| 2026-12-07 | Initial v2 register created. Existing reference-sheet creation status recorded cautiously; source paths, versions, owner approvals, and cross-character validation remain unverified/pending. |\n| 2026-12-07 | Added explicit legacy labels to the earlier Sulaiman profile, master prompt, asset pack, and voice documents. |\n| 2026-12-07 | Located and recorded three committed EP001 Sulaiman image references; classified them as legacy-only, not v2 production masters. |\n| 2026-12-07 | Generated an initial Dodo visual proposal and documented its proposed traits; owner review and final master creation remain pending. |
+| 2026-12-07 | Initial v2 register created. Existing reference-sheet creation status recorded cautiously; source paths, versions, owner approvals, and cross-character validation remain unverified/pending. |\n| 2026-12-07 | Added explicit legacy labels to the earlier Sulaiman profile, master prompt, asset pack, and voice documents. |\n| 2026-12-07 | Located and recorded three committed EP001 Sulaiman image references; classified them as legacy-only, not v2 production masters. |\n| 2026-12-07 | Generated Dodo visual concept v1; project owner approved the visual direction without changes. Durable image storage, refined production sheets, and cross-character validation remain pending. |
