@@ -1,0 +1,66 @@
+# BABY BOYS — Decision Log
+
+**Updated:** 7 December 2026
+
+This log distinguishes current decisions from legacy concepts and pending production work. Record future changes here rather than silently changing the project bible.
+
+## Current v2 direction
+
+| Area | Current decision | Status |
+|---|---|---|
+| Brand | BABY BOYS | Agreed |
+| Brand tagline | Little Pilot, Big Dreams! | Existing brand line; retain |
+| Project identity | Independent original children's entertainment brand | Agreed |
+| Animation | AI-generated stylized 3D animation | Agreed |
+| Audience | Approximately 2–6 years | Agreed |
+| Main cast | Sulaiman, Bubu, Kiko, Dodo | Agreed |
+| Sulaiman name | Replaces Bimo | Agreed |
+| Character color/role | Sulaiman blue explorer; Bubu yellow funny friend; Kiko green problem-solver; Dodo orange dancer | Agreed concept |
+| Content mix | Comedy, adventure, education | Agreed |
+| Story style | Minimal dialogue, expressive action, music and sound effects | Agreed |
+| Shared world | BABY LAND | Agreed concept |
+| Initial locations | Baby House, Happy Playground, Magic Forest, Wonder World | Agreed concept |
+| Primary platform | YouTube Shorts | Agreed |
+| Short duration | 30–60 seconds | Agreed |
+| Reference pacing | 45-second beat sheet | Agreed as flexible template |
+| Aspect ratio | 9:16 | Agreed |
+| Languages | Indonesian and English | Agreed |
+| Title direction | English titles | Agreed |
+| Subtitles/narration | Indonesian and English treatments | Agreed |
+
+## Asset and production status
+
+| Item | Status |
+|---|---|
+| Sulaiman reference sheet | Created; final canonical approval/consistency validation to confirm |
+| Bubu reference sheet | Created; final canonical approval/consistency validation to confirm |
+| Kiko reference sheet | Created; final canonical approval/consistency validation to confirm |
+| Dodo reference sheet | Pending |
+| Cross-character consistency validation | Pending |
+| BABY LAND location reference sheets | To be developed/approved |
+| Reusable production prompts and templates | To be consolidated and validated |
+| Pilot episode under v2 direction | Not yet confirmed in this decision record |
+
+## Legacy concepts that require reconciliation
+
+The previous repository baseline described:
+- Sulaiman as a child whose dream is to become an airplane pilot.
+- Friends named Billy, Lala, and Milo.
+- Target age 2–5.
+- Facebook Page/Reels as the primary distribution platform.
+- A separate character design and story direction.
+
+The newer v2 concept uses a four-baby cast (Sulaiman, Bubu, Kiko, Dodo), target age approximately 2–6, and YouTube Shorts as the primary platform. Preserve the earlier files and episode work; do not delete them. Treat conflicting older decisions as superseded for new v2 work unless the project owner explicitly reactivates them.
+
+The old Sulaiman pilot identity and new Sulaiman blue explorer identity may refer to different creative iterations. Do not merge their appearance, costume, role, or story premise until explicitly reconciled.
+
+## Change record
+
+### 2026-12-07 — Concept v2 consolidated
+- Confirmed the BABY BOYS independent brand and AI-generated 3D animation direction.
+- Replaced working name Bimo with Sulaiman.
+- Recorded four-character roster: Sulaiman, Bubu, Kiko, Dodo.
+- Recorded mixed comedy, adventure, and educational content.
+- Recorded minimal dialogue with expressive animation, music, and sound effects.
+- Recorded BABY LAND and its four initial locations.
+- Set YouTube Shorts, 30–60 seconds, vertical 9:16, and bilingual Indonesian/English delivery as the current planning baseline.
