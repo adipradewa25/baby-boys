@@ -14,6 +14,7 @@ The active creative and production baseline is documented in:
 - [Dodo Production Reference Candidate v1](docs/characters/dodo-production-reference-candidate-v1.md)
 - [Dodo Dance Pose Candidate v1 — superseded direction](docs/characters/dodo-dance-pose-candidate-v1.md)
 - [Dodo Cinematic Dance Pose v2](docs/characters/dodo-cinematic-dance-pose-v2.md)
+- [Dodo Clean Cinematic Dance Pose v2](docs/characters/dodo-clean-cinematic-dance-pose-v2.md)
 - [Short-form Episode Format v2](docs/production/shorts-format-v2.md)
 - [Production Workflow v2](docs/production/WORKFLOW-V2.md)
 - [Decision Log](docs/decisions/decision-log.md)
