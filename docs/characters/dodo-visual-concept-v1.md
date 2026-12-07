@@ -1,9 +1,9 @@
-# Dodo — Visual Concept v1 (Proposal)
+# Dodo — Visual Concept v1 (Approved Direction)
 
 **Character:** Dodo  
 **Role:** Happy dancer and music-lover  
 **Core color:** Orange  
-**Status:** AI-generated visual proposal; awaiting project-owner review. Not a canonical production master.
+**Status:** Visual direction approved by project owner on 7 December 2026. The generated concept sheet is approved as the design-direction reference; final production master packaging and cross-character validation remain pending.
 
 ## 1. Design intent
 
@@ -20,26 +20,35 @@ The generated concept proposes:
 - Front, three-quarter, side, and back views.
 - Expressions including laughter, excitement, surprise, and rhythmic concentration.
 
-These are **proposed design choices**, not approved permanent character traits. They may be revised or rejected by the project owner.
+The project owner approved this visual direction without requested changes. The traits above are now the approved Dodo v1 design direction. They must remain consistent in subsequent refinements unless the project owner approves a revision.
 
 ## 3. Review checklist
 
-- [ ] Project owner approves the overall character direction.
-- [ ] Project owner approves or revises hair, face, body proportions, outfit, and footwear.
-- [ ] Dodo remains visually distinct from the other three characters.
+- [x] Project owner approves the overall character direction.
+- [x] Project owner approves the shown hair, face, body proportions, outfit, and footwear as the v1 visual direction.
+- [ ] Dodo remains visually distinct from the other three characters (cross-character review pending).
 - [ ] Turnaround views maintain consistent anatomy, proportions, colors, and costume construction.
 - [ ] Expression and dance poses are readable and age-appropriate.
-- [ ] A clean, versioned source image is saved to the project's asset storage.
-- [ ] Exact source path, generation prompt, and version are recorded in the asset register.
+- [ ] A clean, versioned source image is saved to the project's durable asset storage; the generated image is currently available in this conversation only.
+- [ ] Exact durable source path and prompt provenance are recorded in the asset register.
 
 ## 4. Production restrictions
 
-Until approval:
-- Treat this as concept art only.
-- Do not use it as a canonical reference for episode production.
-- Do not assume the generated character sheet is anatomically or technically production-ready.
+Approval scope:
+- The project owner approved the v1 visual direction and the generated concept sheet as the reference for further Dodo development.
+- The approval does not certify the sheet as a final animation-ready model sheet or prove that every generated view is anatomically exact.
+- The concept image must be transferred into durable project asset storage and inspected before it is treated as the final production master.
 - Do not invent additional costume, accessory, or backstory details as approved facts.
 
 ## 5. Next gate
 
-The project owner reviews the proposed concept and either approves it as the basis for a refined master, requests changes, or rejects it. Only after that review should the design be refined into final turnaround, expression, and pose sheets.
+**Owner decision (7 December 2026): APPROVED**, with no requested changes. Next, preserve the approved concept image in durable asset storage, then prepare refined turnaround, expression, and dance-pose sheets for production review.
+
+
+## 6. Approval record
+
+- Decision: **Approved by project owner**.
+- Date: 7 December 2026.
+- Scope: Dodo v1 visual direction as shown in the generated concept sheet.
+- Requested changes: None.
+- Remaining gates: durable image storage, technical review/refinement, and cross-character consistency validation.
