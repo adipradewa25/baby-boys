@@ -33,9 +33,9 @@ This log distinguishes current decisions from legacy concepts and pending produc
 
 | Item | Status |
 |---|---|
-| Sulaiman reference sheet | Created; final canonical approval/consistency validation to confirm |
-| Bubu reference sheet | Created; final canonical approval/consistency validation to confirm |
-| Kiko reference sheet | Created; final canonical approval/consistency validation to confirm |
+| Sulaiman reference sheet | Created (reported); source path/version and canonical approval not yet verified |
+| Bubu reference sheet | Created (reported); source path/version and canonical approval not yet verified |
+| Kiko reference sheet | Created (reported); source path/version and canonical approval not yet verified |
 | Dodo reference sheet | Pending |
 | Cross-character consistency validation | Pending |
 | BABY LAND location reference sheets | To be developed/approved |
@@ -55,7 +55,7 @@ The newer v2 concept uses a four-baby cast (Sulaiman, Bubu, Kiko, Dodo), target 
 
 The old Sulaiman pilot identity and new Sulaiman blue explorer identity may refer to different creative iterations. Do not merge their appearance, costume, role, or story premise until explicitly reconciled.
 
-## Change record
+- Character asset register: `docs/characters/asset-register-v2.md` created. It records the known status and explicitly marks image source paths, versions, owner approvals, and validation as pending/unverified until inventoried. No character is yet recorded as a canonical approved production master.\n\n## Change record
 
 ### 2026-12-07 — Concept v2 consolidated
 - Confirmed the BABY BOYS independent brand and AI-generated 3D animation direction.
@@ -70,3 +70,9 @@ The old Sulaiman pilot identity and new Sulaiman blue explorer identity may refe
 - Confirmed “Little Pilot, Big Dreams!” as the permanent BABY BOYS brand tagline.
 - Clarified that the tagline represents the brand's broad promise of imagination, curiosity, and big dreams.
 - Confirmed that the tagline does not constrain every episode to aviation or override the current four-character creative direction.
+
+### 2026-12-07 — Character asset register established
+- Created `docs/characters/asset-register-v2.md` as the tracking index for v2 character visual assets.
+- Recorded Sulaiman, Bubu, and Kiko reference sheets as reported created, while leaving their exact source paths, versions, owner approvals, and validation unverified/pending.
+- Recorded Dodo reference creation and cross-character consistency validation as pending.
+- Established the approval gate: no asset is canonical until the exact version is accessible, reviewed, and explicitly approved by the project owner.
