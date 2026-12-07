@@ -11,8 +11,10 @@ BABY BOYS is an independent original children's entertainment brand built around
 The identity is designed to be recognizable and reusable across episodes, not a collection of unrelated generated clips.
 
 **Brand:** BABY BOYS  
-**Tagline:** Little Pilot, Big Dreams!  
+**Permanent brand tagline:** Little Pilot, Big Dreams!  
 **Core approach:** Four recurring baby characters, colorful worlds, simple stories, expressive visual comedy, and gentle learning.
+
+The permanent tagline is an umbrella brand promise about imagination, curiosity, and big dreams. It does not require every story or every character to be about aviation, and it does not limit the newer Sulaiman explorer identity.
 
 The name Sulaiman replaces the earlier working name Bimo. Do not use Bimo as the current character name.
 
