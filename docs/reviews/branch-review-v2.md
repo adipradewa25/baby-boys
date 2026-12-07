@@ -11,7 +11,7 @@ The v2 concept documents are coherent with one another and capture the current c
 
 **Review outcome: PASS WITH DOCUMENTATION FOLLOW-UPS.**
 
-The active v2 workflow is now documented separately from the preserved legacy workflow. Remaining follow-ups concern visual asset inventory, approvals, Dodo reference creation, and cross-character validation.
+The active v2 workflow is now documented separately from the preserved legacy workflow. Remaining follow-ups concern locating the reported Bubu and Kiko source images, creating and approving the v2 Sulaiman and Dodo references, owner approvals, and cross-character validation.
 
 ## 2. Branch integrity at initial review
 
@@ -95,3 +95,8 @@ This review records findings and their status. It does not approve generated art
 
 The register is a control document, not evidence that the artwork is complete. No visual asset is currently marked as a canonical approved production master. The next asset task is to locate/commit the Sulaiman, Bubu, and Kiko reference source files, record their exact versions and prompt provenance, then create Dodo's reference set and run the cross-character review.
 
+
+
+## 8. Asset inventory follow-up
+
+A repository tree inspection located three Sulaiman JPEG reference files under `episodes/EP001/assets/image/`: the everyday turnaround, expression sheet, and pose/gesture sheet. The EP001 asset-preparation plan identifies these as approved references for the earlier pilot-era Sulaiman. They are therefore recorded in the v2 asset register as legacy-only, not as approved references for the v2 blue explorer. The reported Bubu and Kiko references were not found in the repository tree inspected. No v2 character visual master has been approved by this review.
