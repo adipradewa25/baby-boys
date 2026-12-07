@@ -27,6 +27,7 @@ The active creative and production baseline is documented in:
 - [Kiko Visual Concept v1](docs/characters/kiko-visual-concept-v1.md)
 - [Kiko Master Visual Prompt v1 — Draft](docs/characters/kiko-master-visual-prompt-v1.md)
 - [Kiko Character Reference Candidate v1](docs/characters/kiko-character-reference-candidate-v1.md)
+- [Kiko Clean Character Reference v1](docs/characters/kiko-clean-character-reference-v1.md)
 - [Short-form Episode Format v2](docs/production/shorts-format-v2.md)
 - [Production Workflow v2](docs/production/WORKFLOW-V2.md)
 - [Decision Log](docs/decisions/decision-log.md)
