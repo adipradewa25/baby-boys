@@ -2,7 +2,7 @@
 
 **Baseline:** 7 December 2026  
 **Owner:** Project owner  
-**Status:** Register established; visual source-file inventory and approvals remain pending
+**Status:** Register established; legacy Sulaiman reference files located; v2 visual masters and approvals remain pending
 
 ## 1. Purpose and authority
 
@@ -17,18 +17,18 @@ A created reference is **not automatically canonical**. Do not use an unverified
 
 | Character | v2 role / color | Reference-sheet status | Source file / repository path | Version | Approval | Consistency validation |
 |---|---|---|---|---|---|---|
-| Sulaiman | Explorer / blue | Created (reported; source file not located in this repository inventory) | Not verified — record exact external/local path when supplied or committed | Not recorded | Pending owner approval | Pending |
-| Bubu | Funny friend / yellow | Created (reported; source file not located in this repository inventory) | Not verified — record exact external/local path when supplied or committed | Not recorded | Pending owner approval | Pending |
-| Kiko | Problem-solver / green | Created (reported; source file not located in this repository inventory) | Not verified — record exact external/local path when supplied or committed | Not recorded | Pending owner approval | Pending |
+| Sulaiman | Explorer / blue | v2 reference sheet not verified. Three earlier pilot-era reference files are present (see §3); they are legacy-only and not approved for v2 reuse | Legacy files: `episodes/EP001/assets/image/sulaiman-everyday-turnaround-v1.jpg`; `episodes/EP001/assets/image/sulaiman-expression-sheet-v1.jpg`; `episodes/EP001/assets/image/sulaiman-pose-gesture-sheet-v1.jpg` | Legacy files: v1; v2 master: not created/located | No v2 approval recorded | Pending for v2 |
+| Bubu | Funny friend / yellow | Created (reported in project notes); source image not located in the repository tree reviewed | Not verified — exact local/external source path required | Not recorded | Pending owner approval | Pending |
+| Kiko | Problem-solver / green | Created (reported in project notes); source image not located in the repository tree reviewed | Not verified — exact local/external source path required | Not recorded | Pending owner approval | Pending |
 | Dodo | Dancer / orange | Pending creation | Not available | — | Pending | Pending |
 
-**Canonical production masters:** none recorded yet.
+**Canonical v2 production masters:** none recorded yet. The three committed Sulaiman images belong to the earlier pilot-era EP001 package and must not be treated as v2 blue-explorer masters.
 
 The role and color descriptions above follow [Character Roster v2](character-roster-v2.md). Do not infer costume, accessories, precise proportions, facial details, or other visual attributes from role/color alone.
 
 ## 3. Existing character documentation
 
-These repository files were verified in the v2 branch. They are documentation/prompt references, not proof that corresponding image files are present or approved.
+These repository files were verified in the v2 branch. The EP001 image paths below are also present in the repository, but belong to the earlier pilot-era concept. Their presence does not make them v2-approved assets.
 
 | Character / scope | Verified repository path | Use | Status |
 |---|---|---|---|
@@ -41,6 +41,19 @@ These repository files were verified in the v2 branch. They are documentation/pr
 | Earlier Sulaiman iteration | `docs/characters/sulaiman-voice-identity.md` | Earlier voice identity notes | Legacy notice added |
 
 The earlier Sulaiman documents must not be treated as approved references for the v2 blue-explorer character until explicitly reconciled. Preserve their history.
+
+
+### Verified legacy image files — EP001
+
+The following image files are present in the repository tree under `episodes/EP001/assets/image/`. The EP001 asset-preparation plan describes them as approved references for the earlier Sulaiman pilot concept and notes that they are low-resolution JPEG repository references. They are recorded here for traceability only.
+
+| Exact repository path | File/version | Legacy purpose | v2 use |
+|---|---|---|---|
+| `episodes/EP001/assets/image/sulaiman-everyday-turnaround-v1.jpg` | JPEG, v1 | Earlier Sulaiman everyday turnaround | Do not use as v2 master |
+| `episodes/EP001/assets/image/sulaiman-expression-sheet-v1.jpg` | JPEG, v1 | Earlier Sulaiman expression sheet | Do not use as v2 master |
+| `episodes/EP001/assets/image/sulaiman-pose-gesture-sheet-v1.jpg` | JPEG, v1 | Earlier Sulaiman pose/gesture sheet | Do not use as v2 master |
+
+**Inspection limitation:** This inventory verifies repository paths and the EP001 documentation's stated purpose/status. It does not constitute a fresh visual review of the image pixels, resolution suitability, or v2 identity compatibility. Keep these files intact as legacy references.
 
 ## 4. Required metadata for every visual asset
 
@@ -88,4 +101,4 @@ If any requirement is missing, keep the asset status as Draft, In Review, or Pen
 
 | Date | Change |
 |---|---|
-| 2026-12-07 | Initial v2 register created. Existing reference-sheet creation status recorded cautiously; source paths, versions, owner approvals, and cross-character validation remain unverified/pending. |\n| 2026-12-07 | Added explicit legacy labels to the earlier Sulaiman profile, master prompt, asset pack, and voice documents. |
+| 2026-12-07 | Initial v2 register created. Existing reference-sheet creation status recorded cautiously; source paths, versions, owner approvals, and cross-character validation remain unverified/pending. |\n| 2026-12-07 | Added explicit legacy labels to the earlier Sulaiman profile, master prompt, asset pack, and voice documents. |\n| 2026-12-07 | Located and recorded three committed EP001 Sulaiman image references; classified them as legacy-only, not v2 production masters. |
