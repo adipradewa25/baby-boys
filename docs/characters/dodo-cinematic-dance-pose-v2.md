@@ -2,7 +2,7 @@
 
 **Character:** Dodo  
 **Based on:** Owner-approved Dodo visual concept and turnaround/expression reference v1  
-**Status:** Generated creative direction candidate; owner review pending  
+**Status:** Cinematic direction approved by project owner; clean reference candidate generated, technical review pending  
 **Generated:** 7 December 2026  
 **Intended asset path:** `docs/characters/assets/dodo/dodo-cinematic-dance-pose-v2.png`
 
@@ -48,7 +48,7 @@ Do not treat decorative graphic effects, typography, logo rendering, or generate
 
 ## 5. Owner review checklist
 
-- [ ] Owner approves the more cinematic and energetic visual direction.
+- [x] Owner approves the more cinematic and energetic visual direction.
 - [ ] The poses feel distinctive to Dodo rather than generic dance poses.
 - [ ] Dodo's face, hair, proportions, and outfit remain consistent.
 - [ ] Graphic overlays and generated labels are excluded from the clean production master.
@@ -61,4 +61,13 @@ The generated preview is available in the current ChatGPT conversation. It has n
 
 ## 7. Next gate
 
-Project owner reviews this cinematic direction. If approved, create a clean pose-reference version without generated branding/labels and complete pose-by-pose quality control.
+**Owner decision (7 December 2026): APPROVED.** The project owner accepted the cinematic and energetic direction. A clean reference candidate without generated branding or labels has now been generated; technical inspection and final asset storage remain pending.
+
+
+## 8. Owner approval record
+
+- Decision: **Cinematic direction approved**.
+- Date: 7 December 2026.
+- Requested changes: None.
+- Scope: Overall cinematic dance-pose direction, not yet final binary production asset approval.
+- Next: inspect the clean reference candidate, then store the accepted image and provenance in the repository.
