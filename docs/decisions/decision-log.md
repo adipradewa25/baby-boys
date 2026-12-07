@@ -36,7 +36,7 @@ This log distinguishes current decisions from legacy concepts and pending produc
 | Sulaiman v2 reference sheet | Not yet verified. Three committed EP001 v1 reference images are legacy pilot-era assets, not v2 masters |
 | Bubu reference sheet | Reported created; exact source path/version and canonical approval not yet verified |
 | Kiko reference sheet | Reported created; exact source path/version and canonical approval not yet verified |
-| Dodo visual concept | Initial AI proposal generated; owner review pending; not canonical |
+| Dodo visual concept v1 | Approved by project owner on 2026-12-07; final production sheets and durable image storage pending |
 | Cross-character consistency validation | Pending |
 | BABY LAND location reference sheets | To be developed/approved |
 | Reusable production prompts and templates | To be consolidated and validated |
@@ -89,3 +89,9 @@ The old Sulaiman pilot identity and new Sulaiman blue explorer identity may refe
 - Generated an initial visual concept for Dodo based on the agreed orange dancer/music-lover role.
 - Documented proposed visual traits in `docs/characters/dodo-visual-concept-v1.md`.
 - This is a proposal only. The project owner has not approved the appearance, and no canonical Dodo master is recorded.
+
+### 2026-12-07 — Dodo visual concept v1 approved
+- Project owner approved the generated Dodo v1 visual direction without requested changes.
+- Recorded the visual traits in the v2 character roster and asset register.
+- Added `docs/characters/dodo-master-visual-prompt-v1.md` to guide consistent refinement from the approved concept.
+- Approval applies to the v1 visual direction, not yet to a final animation-ready master sheet. Durable image storage, refined production references, and cross-character validation remain pending.
