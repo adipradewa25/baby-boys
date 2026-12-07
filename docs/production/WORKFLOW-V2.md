@@ -6,7 +6,7 @@
 **Primary format:** YouTube Shorts, vertical 9:16, typically 30–60 seconds  
 **Brand tagline:** Little Pilot, Big Dreams!
 
-This document is the active production workflow for new BABY BOYS work under concept v2. For creative decisions, use the [Project Concept v2](brand/project-concept-v2.md), [Character Roster v2](../characters/character-roster-v2.md), and [Decision Log](../decisions/decision-log.md).
+This document is the active production workflow for new BABY BOYS work under concept v2. For creative decisions, use the [Project Concept v2](../brand/project-concept-v2.md), [Character Roster v2](../characters/character-roster-v2.md), and [Decision Log](../decisions/decision-log.md).
 
 The root-level `WORKFLOW.md` is retained as a historical workflow for the earlier pilot-centered concept. It is not the operating standard for new v2 episodes unless the project owner explicitly reactivates parts of it.
 
