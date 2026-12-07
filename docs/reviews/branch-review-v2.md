@@ -11,7 +11,7 @@ The v2 concept documents are coherent with one another and capture the current c
 
 **Review outcome: PASS WITH DOCUMENTATION FOLLOW-UPS.**
 
-The active v2 workflow is now documented separately from the preserved legacy workflow. Remaining follow-ups concern legacy character labeling and canonical asset tracking/validation.
+The active v2 workflow is now documented separately from the preserved legacy workflow. Remaining follow-ups concern visual asset inventory, approvals, Dodo reference creation, and cross-character validation.
 
 ## 2. Branch integrity at initial review
 
@@ -52,9 +52,9 @@ The existing Sulaiman profile defines the earlier pilot identity and visual desi
 
 **Risk:** Old prompts, visual references, and episode assets may be reused unintentionally for the new character.
 
-**Recommendation:** Add a clear legacy/superseded notice to the old profile and its related prompt/asset-pack documents once those files are reviewed. Preserve all existing assets and history.
+**Action taken:** Added a visible legacy notice to the earlier Sulaiman profile, master prompt, asset pack, voice casting, and voice identity documents. Original content was preserved; the notices distinguish the pilot-era identity from the active v2 blue-explorer specification.
 
-**Status:** Open.
+**Status:** Resolved.
 
 ### F-04 — Asset approval states are correctly cautious but need a canonical asset register
 
@@ -82,7 +82,7 @@ The roster distinguishes created reference sheets from final canonical approval,
 
 ## 5. Recommended next steps
 
-1. Mark old pilot-era character profiles, prompts, and episode plans as legacy without deleting them.
+1. Continue auditing older episode plans and any remaining pilot-era materials; the five character profile/prompt/asset/voice documents reviewed here are now visibly labeled legacy.
 2. Populate the new character asset register with exact source files, versions, and reference provenance; complete Dodo's reference sheet and cross-character validation.
 3. After the character and asset documentation gates, prepare the first v2 episode brief and production package.
 
@@ -94,3 +94,4 @@ This review records findings and their status. It does not approve generated art
 ## 7. Follow-up after register creation
 
 The register is a control document, not evidence that the artwork is complete. No visual asset is currently marked as a canonical approved production master. The next asset task is to locate/commit the Sulaiman, Bubu, and Kiko reference source files, record their exact versions and prompt provenance, then create Dodo's reference set and run the cross-character review.
+
